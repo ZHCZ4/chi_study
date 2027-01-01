@@ -1,0 +1,1457 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#c6e4cd">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>CHI STUDIOS — Agenda 2027</title>
+<style>
+html {color-scheme:light;background:#c6e4cd;-webkit-text-size-adjust:100%}
+body {margin:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button,summary,.cursor-interaction {cursor:pointer}
+:focus-visible {outline:2px solid #24442b;outline-offset:3px}
+::selection{background:#203928;color:#effaf1}
+#chi-studio-desk {width:100%;max-width:1380px;margin-inline:auto}
+#chi-studio-desk .month-chevron {width:.47em;height:.47em;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-.15em) rotate(45deg);margin-left:.2em}
+#chi-studio-desk .edition-note {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;color:var(--soft);font:400 clamp(11px,1.2cqw,14px)/1.6 var(--cn);margin-top:4.8cqw}
+#chi-studio-desk .edition-note i {font:italic 500 1.04em/1.4 var(--rm);letter-spacing:.06em}
+@container chi-studio-desk (max-width:665px){
+ #chi-studio-desk .edition-note{margin-top:7cqw}
+ #chi-studio-desk .edition-note i{display:none}
+}
+
+#chi-studio-desk{container:chi-studio-desk / inline-size;color-scheme:light;--base:#c6e4cd;--page:#dff3e4;--ink:#080c09;--soft:#36493a;--hair:#6a8870;--rm:"Bodoni 72","Bodoni MT",Didot,"Times New Roman","Nimbus Roman","Liberation Serif","Songti SC","Noto Serif CJK SC",serif;--cn:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif SC",serif;--read:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font:16px/1.4 var(--rm);color:var(--ink);-webkit-font-smoothing:antialiased}
+#chi-studio-desk *{box-sizing:border-box}
+#chi-studio-desk [hidden]{display:none!important}
+#chi-studio-desk :is(h1,h2,h3,p,ul,li,figure,form){margin:0;padding:0;color:inherit;font:inherit}
+#chi-studio-desk :is(button,input,select){border-radius:0;box-shadow:none;text-transform:none;letter-spacing:inherit;font:inherit;min-width:0;margin:0;min-height:44px;color:inherit}
+#chi-studio-desk button{padding:0;border:0;background:transparent;appearance:none;text-align:inherit;touch-action:manipulation}
+#chi-studio-desk button:disabled{opacity:.46}
+#chi-studio-desk .ca-main{background:var(--base);padding:0 3.55cqw 3.6cqw;color:var(--ink)}
+#chi-studio-desk .ca-mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:1.35cqw 0 .68cqw}
+#chi-studio-desk .ca-side{display:flex;align-items:center;gap:1.5cqw;letter-spacing:.035em;white-space:nowrap;font:600 clamp(12px,1.53cqw,19px)/1.25 var(--rm)}
+#chi-studio-desk .ca-side:last-child{justify-content:flex-end}
+#chi-studio-desk .ca-side button{display:inline-flex;align-items:center;gap:.42em}
+#chi-studio-desk .ca-side svg{width:1.12em;height:1.12em;stroke-width:1.65}
+#chi-studio-desk .ca-sep{display:inline-block;width:1px;background:var(--ink);height:1.18em}
+#chi-studio-desk .ca-mark{font:900 3.94cqw/1 var(--rm);white-space:nowrap;letter-spacing:-.055em;transform:scaleX(1.09);-webkit-text-stroke:.027em currentColor}
+#chi-studio-desk .ca-sign{font:400 1.5em/1 var(--rm)}
+#chi-studio-desk .ca-idx-icon{width:1.07em;height:.6em;border-top:1.4px solid;border-bottom:1.4px solid;display:inline-block}
+#chi-studio-desk .ca-index[aria-expanded=true] .ca-idx-icon{border:0;position:relative}
+#chi-studio-desk .ca-index[aria-expanded=true] .ca-idx-icon:before,#chi-studio-desk .ca-index[aria-expanded=true] .ca-idx-icon:after{content:"";position:absolute;top:44%;left:0;width:1.1em;height:1.4px;background:currentColor;transform:rotate(45deg)}
+#chi-studio-desk .ca-index[aria-expanded=true] .ca-idx-icon:after{transform:rotate(-45deg)}
+#chi-studio-desk .ca-week{display:grid;grid-template-columns:repeat(7,1fr);border-bottom:1px solid var(--ink);padding-bottom:.6cqw;margin-bottom:2.5cqw}
+#chi-studio-desk .ca-week button{position:relative;display:flex;align-items:center;justify-content:center;font:600 clamp(13px,1.8cqw,21px)/1.1 var(--rm)}
+#chi-studio-desk .ca-week button[aria-pressed=true]:after{position:absolute;content:"";height:1.86em;width:4.52em;border:1.15px solid;border-radius:50% 47% 54% 45%;transform:rotate(-10deg)}
+#chi-studio-desk .ca-stage{display:grid;grid-template-columns:minmax(0,1.82fr) minmax(0,1fr);align-items:start;gap:7.3cqw}
+#chi-studio-desk .ca-sheet{position:relative;background:var(--page);box-shadow:inset 0 1px 0 #fafffb,0 7px 9px -3px #22422669,3px 13px 21px -7px #2c5d3860,7px 2px 10px -6px #284e3299}
+#chi-studio-desk .ca-note{display:flex;flex-direction:column;align-items:flex-start;padding:3.6cqw 3.95cqw 3.05cqw;min-height:39.8cqw}
+#chi-studio-desk .ca-date{font:600 clamp(14px,1.85cqw,20px)/1.25 var(--rm);min-height:28px}
+#chi-studio-desk .ca-time{font:600 clamp(19px,3.25cqw,40px)/1.15 var(--rm);margin:3.18cqw 0 1.65cqw;letter-spacing:-.018em}
+#chi-studio-desk .ca-headline{max-width:100%;font:800 6.38cqw/1.02 var(--rm);letter-spacing:-.058em;-webkit-text-stroke:.015em currentColor;overflow-wrap:anywhere}
+#chi-studio-desk .ca-headline.ca-chinese{max-width:89%;font:700 clamp(24px,4.35cqw,48px)/1.26 var(--cn);letter-spacing:0}
+#chi-studio-desk .ca-headline.ca-long{font-size:clamp(21px,3.1cqw,32px)}
+#chi-studio-desk .ca-step{max-width:78%;font:600 clamp(15px,2.15cqw,24px)/1.6 var(--cn);margin:2.05cqw 0 4cqw;letter-spacing:.035em;overflow-wrap:anywhere}
+#chi-studio-desk .ca-note-actions{display:flex;align-items:center;gap:2.6cqw;margin-top:auto;max-width:77%}
+#chi-studio-desk .ca-solid{display:inline-flex;justify-content:center;align-items:center;min-height:44px;gap:.5em;text-align:center;background:var(--ink);color:#f9fcf9;padding:.73em 1.38em;font:600 clamp(14px,1.75cqw,19px)/1.28 var(--rm);letter-spacing:.018em}
+#chi-studio-desk .ca-light{font:600 clamp(14px,1.72cqw,18px)/1.3 var(--cn);white-space:nowrap;min-width:44px;text-align:center}
+#chi-studio-desk .cs-wire{position:absolute;bottom:-1%;right:0;transform:translateX(13.4%);width:34%;height:auto;pointer-events:none}
+#chi-studio-desk .ca-next{padding:4cqw 0 0;min-width:0}
+#chi-studio-desk .ca-next h2{font:700 clamp(19px,2.4cqw,27px)/1.2 var(--rm);letter-spacing:-.015em;border-bottom:1px solid var(--ink);padding-bottom:1.3cqw;margin-bottom:.85cqw}
+#chi-studio-desk .ca-later{display:grid;grid-template-columns:4.2em 1fr;align-items:center;width:100%;column-gap:.72em;padding:1.22cqw 0;font:600 clamp(13px,1.69cqw,18px)/1.5 var(--cn)}
+#chi-studio-desk .ca-later time{font:600 1.02em/1.3 var(--rm);font-variant-numeric:tabular-nums}
+#chi-studio-desk .ca-later span{min-width:0;overflow-wrap:anywhere}
+#chi-studio-desk .ca-hint{font:400 clamp(13px,1.4cqw,16px)/1.65 var(--read);color:var(--soft);overflow-wrap:anywhere}
+#chi-studio-desk .ca-view{border-top:1px solid var(--ink);margin-top:.68cqw;padding-top:2.45cqw}
+#chi-studio-desk .ca-sub{padding:2.3cqw 5.4cqw 4.15cqw}
+#chi-studio-desk .ca-subbar{display:flex;align-items:center;gap:1em;justify-content:space-between;margin-bottom:1.5cqw}
+#chi-studio-desk .ca-subbar button{font:600 14px/1.3 var(--cn);letter-spacing:.05em}
+#chi-studio-desk .ca-subbar small{font:500 clamp(12px,1.43cqw,16px)/1.3 var(--rm);letter-spacing:.085em}
+#chi-studio-desk .ca-subtitle{font:700 clamp(32px,5.54cqw,55px)/1.05 var(--rm);letter-spacing:-.042em;overflow-wrap:anywhere;margin-bottom:2.3cqw}
+#chi-studio-desk .ca-secondary{display:block;font:500 clamp(14px,1.65cqw,18px)/1.5 var(--cn);letter-spacing:.025em;color:var(--soft);margin-top:.54em}
+#chi-studio-desk .ca-quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4cqw;align-items:center;padding:2.8cqw 0 3.3cqw}
+#chi-studio-desk .ca-quick button{min-height:78px;text-align:left}
+#chi-studio-desk .ca-quick b{display:inline-block;font:600 3.82cqw/1.1 var(--rm);letter-spacing:-.045em}
+#chi-studio-desk .ca-switch{border-top:1px solid var(--hair);padding-top:1.2cqw;display:flex;align-items:center;justify-content:space-between;gap:1em}
+#chi-studio-desk .ca-switch button{font:600 15px/1.3 var(--cn)}
+#chi-studio-desk .ca-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3cqw;margin-top:1.4cqw}
+#chi-studio-desk .ca-more button{font:500 clamp(14px,1.84cqw,19px)/1.3 var(--cn)}
+#chi-studio-desk .ca-field{display:flex;align-items:center;gap:.7em;border-bottom:1px solid var(--ink);padding:7px 0}
+#chi-studio-desk input,#chi-studio-desk select{background:transparent;color:var(--ink);font:400 clamp(16px,2.12cqw,23px)/1.5 var(--read);border:0;padding:.35em .05em}
+#chi-studio-desk input::placeholder{color:#526857}
+#chi-studio-desk .ca-field input{width:100%;flex:1}
+#chi-studio-desk .ca-photo{width:44px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+#chi-studio-desk .ca-photo svg {width:23px;height:23px}
+#chi-studio-desk .ca-samples,#chi-studio-desk .ca-buttons,#chi-studio-desk .ca-fields,#chi-studio-desk .ca-status {display:flex;align-items:center;flex-wrap:wrap;gap:.25em 1.3em}
+#chi-studio-desk .ca-samples{margin-top:.75em;color:var(--soft);font:400 clamp(13px,1.55cqw,17px)/1.42 var(--read)}
+#chi-studio-desk .ca-samples button{text-decoration:underline;text-underline-offset:.32em;text-decoration-thickness:1px}
+#chi-studio-desk .ca-buttons{margin-top:2.45cqw}
+#chi-studio-desk .ca-split{justify-content:space-between}
+#chi-studio-desk .ca-fields{margin:1.4em 0;align-items:end}
+#chi-studio-desk .ca-fields label{font:600 14px/1.45 var(--cn);max-width:100%;min-width:0}
+#chi-studio-desk .ca-fields input,#chi-studio-desk .ca-fields select{display:block;min-height:44px;border-bottom:1px solid var(--ink);font-size:16px;margin-top:.28em;max-width:100%}
+#chi-studio-desk .ca-row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.22em 1.5em;margin-top:.14em;border-bottom:1px solid #92ad98;padding:.91em 0;font:600 clamp(15px,1.97cqw,20px)/1.48 var(--cn);overflow-wrap:anywhere}
+#chi-studio-desk .ca-row span:last-child{font:400 clamp(14px,1.6cqw,17px)/1.65 var(--read);color:var(--soft)}
+#chi-studio-desk .ca-short{font:600 clamp(17px,2.23cqw,24px)/1.7 var(--cn);max-width:37em;overflow-wrap:anywhere;letter-spacing:.015em}
+#chi-studio-desk .ca-caption{font:600 clamp(14px,1.57cqw,17px)/1.36 var(--cn);margin:1.4em 0 .5em}
+#chi-studio-desk .ca-status{border-top:1px solid var(--hair);margin-top:3.7cqw;padding-top:6px;gap:0 1.1em}
+#chi-studio-desk .ca-status span{font:400 14px/1.6 var(--read);margin-right:auto;overflow-wrap:anywhere}
+#chi-studio-desk .ca-status button{font:600 14px/1.3 var(--cn);min-width:44px;text-align:center;text-decoration:underline;text-underline-offset:.32em}
+#chi-studio-desk .ca-thumb{display:block;width:auto;max-width:100%;max-height:160px;margin:1em 0 0;object-fit:contain}
+#chi-studio-desk .ca-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(145px,100%),1fr));gap:1em}
+#chi-studio-desk .ca-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+#chi-studio-desk figcaption{font:400 14px/1.45 var(--read);padding-top:.5em;overflow-wrap:anywhere}
+#chi-studio-desk .ca-under{font:600 15px/1.5 var(--cn);text-decoration:underline;text-underline-offset:.29em;text-decoration-thickness:1px}
+#chi-studio-desk .ca-field-static{min-height:1.55em}
+#chi-studio-desk .ca-warn{font:500 14px/1.5 var(--read);color:#7f1822}
+#chi-studio-desk .ca-space{margin-top:1em}
+#chi-studio-desk .ca-fold{margin:1.25em 0 0;font:500 clamp(15px,1.75cqw,18px)/1.65 var(--cn)}
+#chi-studio-desk .ca-fold summary{min-height:44px;padding:.45em 0}
+@media(hover:hover){
+  #chi-studio-desk :is(.ca-side button,.ca-light,.ca-quick button:hover b,.ca-more button,.ca-under,.ca-subbar button,.ca-switch button,.ca-later span):hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+  #chi-studio-desk .ca-solid:hover{background:#243c2c}
+}
+@container chi-studio-desk (max-width:800px){
+ #chi-studio-desk .ca-note{min-height:44cqw}
+ #chi-studio-desk .ca-side{gap:1.26cqw;letter-spacing:.025em}
+ #chi-studio-desk .ca-note-actions{gap:2cqw}
+ #chi-studio-desk .ca-solid{padding:.7em 1.13em}
+ #chi-studio-desk .ca-later{grid-template-columns:3.48em 1fr}
+}
+@container chi-studio-desk (max-width:665px){
+ #chi-studio-desk .ca-main{padding:0 4cqw 5.2cqw}
+ #chi-studio-desk .ca-mast{padding:2.3cqw 0 .8cqw}
+ #chi-studio-desk .ca-mark{font-size:6.1cqw;transform:scaleX(1.05)}
+ #chi-studio-desk .ca-side{font-size:clamp(11px,2.94cqw,15px);letter-spacing:.035em}
+ #chi-studio-desk .ca-side :is(.ca-month,.ca-desk,.ca-sep){display:none}
+ #chi-studio-desk .ca-week{padding:0 0 2.2cqw;margin-bottom:4.5cqw}
+ #chi-studio-desk .ca-week button{font-size:clamp(14px,4cqw,19px);flex-direction:column;gap:3px}
+ #chi-studio-desk .ca-week .ca-dow{font-size:clamp(11px,2.65cqw,14px);letter-spacing:.015em}
+ #chi-studio-desk .ca-week button[aria-pressed=true]:after{height:2.85em;width:2.64em;transform:rotate(-11deg)}
+ #chi-studio-desk .ca-stage{grid-template-columns:100%;gap:7cqw}
+ #chi-studio-desk .ca-note{padding:4cqw 5.6cqw 5.6cqw;min-height:74cqw}
+ #chi-studio-desk .ca-date{font-size:clamp(15px,3.9cqw,22px);min-height:44px}
+ #chi-studio-desk .ca-time{font-size:5.4cqw;margin:4.2cqw 0 2.7cqw}
+ #chi-studio-desk .ca-headline{font-size:10.6cqw}
+ #chi-studio-desk .ca-headline.ca-chinese{font-size:7.4cqw}
+ #chi-studio-desk .ca-headline.ca-long{font-size:5.8cqw}
+ #chi-studio-desk .ca-step{font-size:clamp(14px,4cqw,21px);margin:3.5cqw 0 7.6cqw;max-width:78%;letter-spacing:0}
+ #chi-studio-desk .ca-note-actions{gap:3.2cqw;max-width:80%}
+ #chi-studio-desk .ca-note-actions .ca-solid{font-size:clamp(12px,3.5cqw,18px);padding:.68em 1.03em;white-space:nowrap}
+ #chi-studio-desk .cs-wire{width:32.1%}
+ #chi-studio-desk .ca-next{padding:0 .6cqw}
+ #chi-studio-desk .ca-next h2{font-size:clamp(18px,4.65cqw,23px);padding-bottom:2cqw}
+ #chi-studio-desk .ca-later{grid-template-columns:5.3em 1fr;font-size:clamp(14px,3.8cqw,18px)}
+ #chi-studio-desk .ca-view{padding-top:4.5cqw}
+ #chi-studio-desk .ca-sub{padding:2.1cqw 5.1cqw 5.3cqw}
+ #chi-studio-desk .ca-quick{grid-template-columns:100%;gap:0;padding:.1em 0 .9em}
+ #chi-studio-desk .ca-quick button{display:flex;align-items:center;justify-content:space-between;min-height:clamp(58px,16cqw,74px);gap:2.8cqw}
+ #chi-studio-desk .ca-quick b{font-size:clamp(24px,7.55cqw,36px)}
+ #chi-studio-desk .ca-quick .ca-secondary{font-size:clamp(13px,3.4cqw,17px);margin-top:0}
+ #chi-studio-desk .ca-more{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #chi-studio-desk .ca-subtitle{margin:4.8cqw 0;font-size:clamp(30px,8.85cqw,42px)}
+ #chi-studio-desk .ca-buttons{margin-top:5cqw}
+ #chi-studio-desk .ca-fields{gap:1em}
+ #chi-studio-desk .ca-fields input{max-width:100%}
+ #chi-studio-desk .ca-status{margin-top:5.25cqw;gap:0 .68em}
+ #chi-studio-desk .ca-status span{flex:1}
+ #chi-studio-desk .ca-samples{gap:0 1em}
+ #chi-studio-desk .ca-samples button{font-size:13px}
+ #chi-studio-desk .ca-field input{font-size:16px}
+}
+#chi-studio-desk .cs-sheet {
+  position:relative;
+  background:var(--sheet);
+  box-shadow:0 1px 0 #f9fffa inset,0 7px 8px -3px #1844225e,1px 14px 18px -8px #244a3261,5px 1px 8px -4px #315b3a4f;
+  margin:2.45cqw 0 0;padding:3.7cqw 4.3cqw 0;
+}
+#chi-studio-desk .cs-columns {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5.25cqw}
+#chi-studio-desk .cs-heading {
+  font:700 2.7cqw/1.16 var(--roman);letter-spacing:-.037em;
+  border-bottom:1px solid var(--ink);padding-bottom:1.25cqw;margin-bottom:.68cqw;
+}
+#chi-studio-desk .cs-ring {display:inline-block;position:relative;letter-spacing:.012em}
+#chi-studio-desk .cs-ring::after {
+  content:"";position:absolute;inset:-7% -33% -3% -29%;
+  transform:rotate(-9deg);border:1.35px solid var(--ink);
+  border-radius:51% 47% 53% 46% / 54% 47% 54% 46%;
+}
+#chi-studio-desk .cs-entries {display:grid;gap:0}
+#chi-studio-desk .cs-entry {
+  position:relative;display:grid;grid-template-columns:2.95cqw auto;
+  text-align:left;align-items:start;padding:1.26cqw 0;
+}
+#chi-studio-desk .cs-num {
+  padding-top:.26em;letter-spacing:.02em;
+  font:italic 500 clamp(12px,1.52cqw,17px)/1.25 var(--roman);color:var(--sub);
+  font-variant-numeric:tabular-nums;
+}
+#chi-studio-desk .cs-en {
+  display:block;font:600 clamp(15px,2.45cqw,30px)/1.05 var(--roman);letter-spacing:-.036em;
+}
+#chi-studio-desk .cs-cn {
+  display:block;color:var(--sub);font:500 clamp(12px,1.4cqw,16px)/1.4 var(--song);
+  margin-top:.45em;letter-spacing:.055em;
+}
+#chi-studio-desk .cs-editions {
+  margin-top:2cqw;border-top:1px solid var(--ink);
+  min-height:11cqw;display:flex;align-items:center;
+  gap:6.25cqw;padding:1.45cqw 10.75cqw 1.45cqw 0;
+}
+#chi-studio-desk .cs-week {
+  display:flex;gap:1.3cqw;align-items:baseline;
+  text-align:left;white-space:nowrap;
+}
+#chi-studio-desk .cs-week .cs-en {
+  font:italic 600 clamp(19px,3.24cqw,35px)/1.3 var(--roman);letter-spacing:-.05em;
+}
+#chi-studio-desk .cs-week .cs-cn {margin:0;color:var(--ink)}
+#chi-studio-desk .cs-week .cs-en::after {
+  content:"↗";font:400 .57em/1 "Times New Roman",serif;vertical-align:.41em;margin-left:.32em
+}
+#chi-studio-desk .cs-wire {position:absolute;pointer-events:none;right:0;bottom:0;width:14.7cqw;transform:translate(13.4%,4%)}
+#chi-studio-desk .cs-bottom {
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  padding:1.78cqw .08cqw 1.16cqw;
+}
+#chi-studio-desk .cs-draft {
+  color:#374d3d;display:flex;align-items:baseline;gap:.86em;
+  font:500 12px/1.6 var(--song);letter-spacing:.07em;
+}
+#chi-studio-desk .cs-draft i {font:italic 500 15px/1.2 var(--roman);letter-spacing:0}
+#chi-studio-desk .cs-supplement {display:flex;gap:3.1cqw;align-items:center}
+#chi-studio-desk .cs-supplement button {font:600 clamp(12px,1.47cqw,16px)/1.4 var(--song);letter-spacing:.03em}
+#chi-studio-desk .cs-supplement button[aria-current] {text-decoration:underline;text-underline-offset:.33em}
+#chi-studio-desk .cs-inside {padding:1.3cqw 4.3cqw 3cqw}
+#chi-studio-desk .cs-crumb {display:flex;align-items:center;justify-content:space-between;gap:1em}
+#chi-studio-desk .cs-back {font:600 14px/1.3 var(--roman);letter-spacing:.08em}
+#chi-studio-desk .cs-back strong {display:inline-block;margin-right:.6em;font-size:1.15em;font-weight:400}
+#chi-studio-desk .cs-locator {font:500 13px/1.4 var(--song);color:var(--sub);letter-spacing:.055em}
+#chi-studio-desk .cs-titles {
+  display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1.65cqw;row-gap:6px;
+  margin:1.2cqw 0 2.15cqw;padding-bottom:1.75cqw;border-bottom:1px solid var(--ink);
+}
+#chi-studio-desk .cs-titles h2 {
+  font:700 clamp(31px,5.16cqw,57px)/1.03 var(--roman);letter-spacing:-.052em;
+}
+#chi-studio-desk .cs-titles p {font:600 clamp(15px,2.08cqw,23px)/1.4 var(--song);letter-spacing:.04em}
+#chi-studio-desk .cs-body {display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);gap:5.25cqw}
+#chi-studio-desk .cs-body .cs-list {display:grid;gap:1.35cqw;align-content:start}
+#chi-studio-desk .cs-pair {display:grid;grid-template-columns:1.5em 1fr;gap:.59em}
+#chi-studio-desk .cs-pair .cs-num {padding-top:.15em;font-size:14px}
+#chi-studio-desk .cs-pair dt {
+  font:700 clamp(15px,1.72cqw,19px)/1.37 var(--song);letter-spacing:.02em;
+}
+#chi-studio-desk .cs-pair dd,#chi-studio-desk .cs-side p{
+  margin-top:4px;color:#2a3c30;font:400 clamp(13px,1.44cqw,16px)/1.68 var(--reading);text-wrap:pretty;
+}
+#chi-studio-desk .cs-side {display:grid;align-content:start;gap:2.2cqw}
+#chi-studio-desk .cs-side h3 {font:600 clamp(14px,1.5cqw,17px)/1.4 var(--song);letter-spacing:.04em}
+#chi-studio-desk .cs-side p {margin-top:7px}
+#chi-studio-desk .cs-related {display:flex;flex-wrap:wrap;gap:0 1.35em;align-items:baseline}
+#chi-studio-desk .cs-related button {font:600 clamp(13px,1.5cqw,17px)/1.4 var(--song);text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:1px}
+#chi-studio-desk .cs-related button::after {content:" ↗";font:400 1em var(--roman)}
+#chi-studio-desk .cs-side .cs-legend {padding-top:1.18em;border-top:1px solid #6a856f}
+#chi-studio-desk .cs-reset {
+  display:flex;align-items:center;gap:1.5em;
+  margin-top:1.5em;border-top:1px solid #829885;justify-content:space-between;
+}
+#chi-studio-desk .cs-reset button {font:600 13px/1.4 var(--song)}
+#chi-studio-desk .cs-previous {text-align:left}
+@media(hover:hover) {
+  #chi-studio-desk :is(.cs-entry,.cs-week):hover .cs-en,#chi-studio-desk :is(.cs-tools button,.cs-supplement button,.cs-back,.cs-reset button):hover {
+    text-decoration:underline;text-underline-offset:.21em;text-decoration-thickness:1px;
+  }
+  #chi-studio-desk .cs-related button:hover {color:#38593e}
+}
+@container chi-studio-desk (max-width:809px){
+  #chi-studio-desk .cs-sheet {padding:4.1cqw 3.6cqw 0}
+  #chi-studio-desk .cs-columns {gap:3.8cqw}
+  #chi-studio-desk .cs-tools {font-size:1.66cqw;gap:1.4cqw;letter-spacing:.03em}
+  #chi-studio-desk .cs-entry {grid-template-columns:3.5cqw auto;padding:1.53cqw 0}
+  #chi-studio-desk .cs-heading {font-size:3cqw}
+  #chi-studio-desk .cs-en {font-size:2.8cqw}
+  #chi-studio-desk .cs-week {display:grid;gap:.3em}
+  #chi-studio-desk .cs-week .cs-en {font-size:3.8cqw}
+  #chi-studio-desk .cs-editions {gap:9.2cqw;padding-top:2.45cqw;padding-bottom:2.9cqw}
+  #chi-studio-desk .cs-wire {width:15.2cqw}
+  #chi-studio-desk .cs-inside {padding:1.25cqw 3.6cqw 1.35cqw}
+  #chi-studio-desk .cs-body {gap:4.1cqw}
+  #chi-studio-desk .cs-body .cs-list {gap:15px}
+}
+@container chi-studio-desk (max-width:665px) {
+  #chi-studio-desk .cs-shell {padding:0 3.65cqw}
+  #chi-studio-desk .cs-top {grid-template-columns:1fr auto 1fr;padding:8px 0 0;row-gap:0}
+  #chi-studio-desk .cs-tools {display:contents;font-size:clamp(11px,2.85cqw,14px)}
+  #chi-studio-desk .cs-masthead {grid-column:2;grid-row:1;font-size:6.13cqw;letter-spacing:-.054em}
+  #chi-studio-desk .cs-index {grid-column:1;grid-row:1;justify-self:start}
+  #chi-studio-desk .cs-tools .cs-month {grid-column:1/3;grid-row:2;justify-self:start}
+  #chi-studio-desk .cs-tools .cs-study {grid-column:2/4;grid-row:2;justify-self:end}
+  #chi-studio-desk .cs-tools .cs-add {grid-column:3;grid-row:1;justify-self:end}
+  #chi-studio-desk .cs-line {display:none}
+  #chi-studio-desk .cs-sheet {margin-top:4.8cqw;padding:6.25cqw 3.24cqw 0}
+  #chi-studio-desk .cs-columns {gap:2.5cqw}
+  #chi-studio-desk .cs-heading {font-size:4.15cqw;padding-bottom:3.2cqw;letter-spacing:-.041em;text-align:center;margin-bottom:1.65cqw}
+  #chi-studio-desk .cs-entry {grid-template-columns:100%;text-align:center;padding:0;align-items:center;min-height:clamp(61px,15.6cqw,78px)}
+  #chi-studio-desk .cs-entry .cs-num {display:none}
+  #chi-studio-desk .cs-entry .cs-en {font-size:clamp(15px,4cqw,22px);line-height:1.16}
+  #chi-studio-desk .cs-cn {margin-top:.46em;font-size:clamp(11px,2.98cqw,14px);letter-spacing:0}
+  #chi-studio-desk .cs-editions {margin-top:2.5cqw;padding:4.5cqw 14cqw 4.5cqw 1.2cqw;gap:5.9cqw}
+  #chi-studio-desk .cs-week .cs-en {font-size:clamp(16px,4.8cqw,26px);letter-spacing:-.05em}
+  #chi-studio-desk .cs-week .cs-cn {font-size:clamp(11px,3.06cqw,14px)}
+  #chi-studio-desk .cs-wire {width:18cqw}
+  #chi-studio-desk .cs-bottom {padding:4.2cqw 0 2cqw}
+  #chi-studio-desk .cs-draft {font-size:12px;letter-spacing:0}
+  #chi-studio-desk .cs-draft i {display:none}
+  #chi-studio-desk .cs-supplement {gap:3.5cqw}
+  #chi-studio-desk .cs-supplement button {font-size:12px;letter-spacing:0}
+  #chi-studio-desk .cs-inside {padding:1.2cqw 4.2cqw 1cqw}
+  #chi-studio-desk .cs-titles {padding:3cqw 0 4cqw;margin-bottom:4.5cqw;column-gap:13px}
+  #chi-studio-desk .cs-body {grid-template-columns:1fr;gap:20px}
+  #chi-studio-desk .cs-side {border-top:1px solid #7e9784;padding-top:17px;gap:15px}
+  #chi-studio-desk .cs-pair {grid-template-columns:1.2em 1fr}
+  #chi-studio-desk .cs-reset {margin-top:.4em}
+  #chi-studio-desk .cs-locator {font-size:12px}
+}
+@container chi-studio-desk (max-width:365px){
+  #chi-studio-desk .cs-draft {display:none}
+  #chi-studio-desk .cs-supplement {width:100%;justify-content:space-between}
+  #chi-studio-desk .cs-editions {gap:4cqw;padding-left:0}
+  #chi-studio-desk .cs-entry .cs-en {letter-spacing:-.047em;font-size:14px}
+}
+#chi-studio-desk {
+  --sheet:var(--page);--roman:var(--rm);--song:var(--cn);--reading:var(--read);--sub:var(--soft);
+}
+#chi-studio-desk #ca-catalog{padding-top:0}
+#chi-studio-desk .ca-stage{
+  grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);
+  grid-template-areas:"sheet next" "sheet ask";grid-template-rows:auto 1fr;
+  align-items:start;gap:1.12cqw 7cqw;
+}
+#chi-studio-desk .ca-note {grid-area:sheet;min-height:44.2cqw;align-self:stretch;padding:3.8cqw 3.9cqw 3.3cqw}
+#chi-studio-desk .ca-note .cs-wire {width:35.5%;bottom:-.9%;transform:translateX(13.4%)}
+#chi-studio-desk .ca-note[data-help="true"]>:not(.ch-reply,.cs-wire){display:none}
+#chi-studio-desk .ca-time{margin-top:3.72cqw}
+#chi-studio-desk .ca-step{margin-top:2.9cqw}
+#chi-studio-desk .ca-next{grid-area:next;padding:3.3cqw 0 0}
+#chi-studio-desk .ca-next h2{font:700 clamp(17px,2.38cqw,25px)/1.2 var(--rm);letter-spacing:-.025em;padding-bottom:0;margin:0 0 1.09cqw;border:0}
+#chi-studio-desk .ca-next .ch-nextday{border-top:1px solid var(--hair);padding-top:2.45cqw;margin-top:1.85cqw}
+#chi-studio-desk .ca-later{width:100%;padding:.55cqw 0;align-items:center;text-align:left;display:grid;grid-template-columns:3.5em minmax(0,1fr) auto;gap:.66em;min-height:3.65cqw;font:600 clamp(13px,1.82cqw,19px)/1.31 var(--rm);letter-spacing:-.014em}
+#chi-studio-desk .ca-later time{font-size:.99em;font-variant-numeric:tabular-nums}
+#chi-studio-desk .ca-later small{font:600 .92em/1.35 var(--rm)}
+#chi-studio-desk .ch-free{font-weight:500;color:var(--soft);cursor:default}
+#chi-studio-desk .ch-more{font:500 13px/1.3 var(--cn);text-decoration:underline;text-underline-offset:.28em}
+#chi-studio-desk .ch-ask{grid-area:ask;align-self:end;min-width:0;padding-bottom:.4cqw}
+#chi-studio-desk .ch-writing{display:flex;align-items:center;gap:1cqw;border-bottom:1px solid var(--ink)}
+#chi-studio-desk .ch-writing .ch-ask-label{display:flex;align-items:center;min-height:44px;flex-shrink:0;font:italic 600 clamp(17px,2.2cqw,24px)/1.2 var(--rm);letter-spacing:-.036em;white-space:nowrap}
+#chi-studio-desk .ch-writing input{margin:0;padding:0;flex:1 1 0;min-width:0;background:none;border:0;font:400 16px/1.5 var(--read)}
+#chi-studio-desk .ch-writing input::placeholder{color:#3f5344;font:400 clamp(12px,1.45cqw,16px)/1.5 var(--cn)}
+#chi-studio-desk .ch-send{display:flex;justify-content:flex-end;align-items:center;font:400 24px/1 var(--rm);min-width:38px}
+#chi-studio-desk .ch-ideas{display:flex;align-items:center;flex-wrap:wrap;column-gap:1.15em;padding-top:.25em}
+#chi-studio-desk .ch-ideas button{font:500 clamp(12px,1.37cqw,15px)/1.4 var(--cn);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--hair);text-underline-offset:.3em}
+#chi-studio-desk .ch-reply{display:flex;flex-direction:column;width:100%;flex:1;min-width:0}
+#chi-studio-desk .ch-topline{display:flex;justify-content:space-between;align-items:center;gap:1em}
+#chi-studio-desk .ch-topline>span{font:500 clamp(13px,1.65cqw,17px)/1.5 var(--cn);overflow-wrap:anywhere;color:var(--soft)}
+#chi-studio-desk .ch-topline b{font:italic 650 clamp(18px,2cqw,24px)/1.3 var(--rm);color:var(--ink);margin-right:.55em}
+#chi-studio-desk .ch-close{display:flex;align-items:center;justify-content:center;font:400 28px/1 var(--rm);width:44px;margin-right:-.45em;flex-shrink:0}
+#chi-studio-desk .ch-when{font:600 clamp(15px,2.08cqw,23px)/1.4 var(--cn);margin-top:2.35cqw;letter-spacing:.02em}
+#chi-studio-desk h2.ch-slot{font:800 5.35cqw/1.12 var(--rm);letter-spacing:-.042em;margin-top:1.05cqw;font-variant-numeric:lining-nums}
+#chi-studio-desk h2.ch-slot.ch-smalltitle{font:700 3.86cqw/1.32 var(--cn);letter-spacing:0;max-width:90%}
+#chi-studio-desk .ch-benefit{font:500 clamp(14px,1.82cqw,19px)/1.62 var(--cn);max-width:79%;margin:1.75cqw 0 3.25cqw;text-wrap:pretty;overflow-wrap:anywhere}
+#chi-studio-desk .ch-confirm{display:flex;gap:1.6cqw;align-items:center;margin-top:auto;max-width:76%;flex-wrap:wrap}
+#chi-studio-desk .ch-confirm .ca-solid{padding-inline:1.2em;font-family:var(--cn)}
+#chi-studio-desk .ch-manual{font:500 clamp(13px,1.5cqw,16px)/1.5 var(--cn);min-width:44px;color:var(--soft)}
+#chi-studio-desk .ca-status{margin:0 0 1.85cqw;border-top:0;border-bottom:1px solid var(--hair);padding-top:0}
+#chi-studio-desk .ca-status span {min-width:0;overflow-wrap:anywhere}
+#chi-studio-desk .ca-fold .cs-pair{margin:1.15em 0}
+#chi-studio-desk .cs-pair dl, #chi-studio-desk .cs-pair dt,#chi-studio-desk .cs-pair dd{margin:0}
+#chi-studio-desk .cs-pair dd{margin-top:.4em}
+#chi-studio-desk .ca-sub .cs-side{margin:1.5em 0 0}
+@media(pointer:coarse){
+ #chi-studio-desk .ca-next button,#chi-studio-desk .ca-date{min-height:44px}
+ #chi-studio-desk .ch-send{min-width:44px}
+}
+@container chi-studio-desk (min-width:666px) and (max-width:800px){
+ #chi-studio-desk .ca-note{min-height:48cqw}
+ #chi-studio-desk .ca-later{min-height:4.2cqw;font-size:13px;grid-template-columns:3.18em minmax(0,1fr) auto;gap:.36em}
+ #chi-studio-desk .ca-next h2{font-size:17px}
+ #chi-studio-desk .ch-confirm{gap:1cqw}
+ #chi-studio-desk .ch-ask input::placeholder{font-size:11px}
+}
+@container chi-studio-desk (max-width:665px){
+ #chi-studio-desk .ca-mast{grid-template-rows:auto auto;padding:1.7cqw 0 .6cqw;row-gap:0}
+ #chi-studio-desk .ca-side{display:contents}
+ #chi-studio-desk .ca-mark{grid-row:1;grid-column:2}
+ #chi-studio-desk .ca-side .ca-index{grid-row:1;grid-column:1;justify-self:start}
+ #chi-studio-desk .ca-side .ca-add{grid-row:1;grid-column:3;justify-self:end}
+ #chi-studio-desk .ca-side .ca-month{display:flex;grid-row:2;grid-column:1/3;justify-self:start;letter-spacing:.05em}
+ #chi-studio-desk .ca-side .ca-desk{display:flex;grid-row:2;grid-column:2/4;justify-self:end;letter-spacing:.05em}
+ #chi-studio-desk .ca-stage{grid-template-columns:minmax(0,1fr);grid-template-areas:"sheet" "ask" "next";grid-template-rows:auto auto auto;gap:5.6cqw}
+ #chi-studio-desk .ca-note{min-height:74cqw;padding:4cqw 5.6cqw 5.6cqw}
+ #chi-studio-desk .ca-note .cs-wire{width:31.2%;bottom:-.6%}
+ #chi-studio-desk .ca-step{margin-top:3.3cqw}
+ #chi-studio-desk .ca-next{padding:0}
+ #chi-studio-desk .ca-next h2{font-size:clamp(18px,4.75cqw,24px);margin-bottom:1.9cqw}
+ #chi-studio-desk .ca-next .ch-nextday{padding-top:4.5cqw;margin-top:2.8cqw}
+ #chi-studio-desk .ca-later{font-size:clamp(16px,4.45cqw,20px);min-height:44px;gap:.5em;padding:1.75cqw 0}
+ #chi-studio-desk .ca-next p.ca-later{min-height:34px}
+ #chi-studio-desk .ch-writing{gap:3cqw}
+ #chi-studio-desk .ch-writing .ch-ask-label{font-size:clamp(20px,5.55cqw,26px)}
+ #chi-studio-desk .ch-writing input::placeholder{font-size:14px}
+ #chi-studio-desk .ch-ideas{column-gap:4.4cqw;padding:0}
+ #chi-studio-desk .ch-ideas button{font-size:clamp(13px,3.55cqw,16px)}
+ #chi-studio-desk .ch-when{margin-top:4cqw;font-size:clamp(15px,4.33cqw,22px)}
+ #chi-studio-desk h2.ch-slot{font-size:9.4cqw;margin-top:2.22cqw}
+ #chi-studio-desk h2.ch-slot.ch-smalltitle{font-size:6.4cqw}
+ #chi-studio-desk .ch-benefit{font-size:clamp(14px,3.85cqw,20px);margin:3.4cqw 0 5.2cqw}
+ #chi-studio-desk .ch-topline>span{font-size:clamp(12px,3.7cqw,16px)}
+ #chi-studio-desk .ch-confirm{gap:2.7cqw;max-width:81%}
+ #chi-studio-desk .ch-confirm .ca-solid{padding-inline:.8em;font-size:clamp(14px,3.6cqw,18px)}
+ #chi-studio-desk .ca-status{margin:-1.1cqw 0 4.2cqw}
+ #chi-studio-desk .ca-status span{font-size:13px}
+ #chi-studio-desk .cs-entry .cs-cn{white-space:nowrap}
+}
+@container chi-studio-desk (max-width:365px){
+ #chi-studio-desk .ch-confirm{gap:1.5cqw;max-width:80%}
+ #chi-studio-desk .ch-confirm .ca-solid{padding-inline:.65em}
+ #chi-studio-desk .ch-ideas{column-gap:2.8cqw}
+ #chi-studio-desk .ch-ideas button{font-size:12px}
+}
+</style>
+</head>
+<body>
+<div id="chi-studio-desk" lang="zh-Hans">
+
+<div class="ca-main">
+  <header class="ca-mast">
+    <nav class="ca-side" aria-label="目录和日历">
+      <button class="ca-index cursor-interaction" type="button" data-do="index" aria-expanded="false" aria-controls="ca-catalog"><span class="ca-idx-icon" aria-hidden="true"></span>INDEX</button>
+      <span class="ca-sep" aria-hidden="true"></span>
+      <button class="ca-month cursor-interaction" type="button" data-do="calendar"><span id="ca-month-text">JANUARY 2027</span><span class="month-chevron" aria-hidden="true"></span></button>
+    </nav>
+    <button class="ca-mark cursor-interaction" type="button" data-do="home" aria-label="CHI STUDIOS，回到日程">CHI STUDIOS</button>
+    <nav class="ca-side" aria-label="学习和记录">
+      <button class="ca-desk cursor-interaction" type="button" data-do="desk">STUDY DESK ↗</button>
+      <span class="ca-sep" aria-hidden="true"></span>
+      <button class="ca-add cursor-interaction" type="button" data-do="add"><span class="ca-sign" aria-hidden="true">+</span> ADD</button>
+    </nav>
+  </header>
+  <main>
+    <div id="ca-home">
+      <nav class="ca-week" aria-label="本周日期"></nav>
+      <div class="ca-status" id="ca-confirm" role="status" aria-live="polite" hidden></div>
+      <div class="ca-stage">
+        <article class="ca-sheet ca-note" aria-label="现在做的一件事">
+          <button class="ca-date cursor-interaction" type="button" data-do="calendar" aria-label="选择日期"></button>
+          <p class="ca-time"></p>
+          <h2 class="ca-headline" aria-live="polite"></h2>
+          <p class="ca-step"></p>
+          <div class="ca-note-actions"></div>
+          <section id="ch-reply" class="ch-reply" aria-label="GPT 辅助建议预览" aria-live="polite" hidden></section>
+          <canvas class="cs-wire" width="776" height="940" aria-hidden="true"></canvas>
+        </article>
+        <aside class="ca-next" id="ca-later" aria-label="后续安排"></aside>
+        <div class="ch-ask">
+          <form class="ch-writing" id="ch-form">
+            <button type="button" class="ch-ask-label cursor-interaction" data-do="suggest" aria-controls="ch-ideas" aria-expanded="false">Ask GPT</button>
+            <input id="ch-prompt" name="question" type="text" enterkeyhint="send" autocomplete="off" maxlength="128" placeholder="临时有变化？" aria-label="给 GPT 补充要求">
+            <button type="submit" class="ch-send cursor-interaction" aria-label="获取建议">↗</button>
+          </form>
+          <div id="ch-ideas" class="ch-ideas" hidden>
+            <button type="button" class="cursor-interaction" data-do="idea">今晚不想学了</button>
+            <button type="button" class="cursor-interaction" data-do="idea">只有 10 分钟</button>
+            <button type="button" class="cursor-interaction" data-do="idea">怎么开始？</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="ca-view" id="ca-catalog" hidden>
+    <section class="cs-sheet" id="cs-directory" aria-label="CHI STUDIOS 总目录">
+      <div id="cs-columns" class="cs-columns"></div>
+      <nav class="cs-editions" aria-label="每周两刊">
+        <button class="cs-week cursor-interaction" type="button" data-do="go" data-value="edit"><span class="cs-en">The Edit</span><span class="cs-cn">时尚周刊</span></button>
+        <button class="cs-week cursor-interaction" type="button" data-do="go" data-value="weekend"><span class="cs-en">Weekend Edit</span><span class="cs-cn">周末精选</span></button>
+      </nav>
+      <canvas class="cs-wire" id="ca-indexwire" width="776" height="940" aria-hidden="true"></canvas>
+    </section>
+  <footer class="cs-bottom">
+    <div class="cs-draft"><i>Chi Studios, 2027</i></div>
+    <nav class="cs-supplement" aria-label="结构说明">
+      <button type="button" class="cursor-interaction" data-do="go" data-value="background">后台处理</button>
+      <button type="button" class="cursor-interaction" data-do="go" data-value="shared">记录共用</button>
+      <button type="button" class="cursor-interaction" data-do="go" data-value="private">隐私边界</button>
+    </nav>
+  </footer>
+    </section>
+    <section class="ca-view" id="ca-inside" hidden>
+      <div class="ca-sheet ca-sub">
+        <div class="ca-subbar"><button class="cursor-interaction" type="button" data-do="back">← 返回</button><small id="ca-kicker"></small></div>
+        <div id="ca-content"></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="edition-note"><i>CHI STUDIOS &nbsp; / &nbsp; PREVIEW</i><span>示例日程 · Ask GPT 为本地模拟 · 刷新后复原</span></footer>
+</div>
+</div>
+<noscript>请启用 JavaScript 试用日程预览。</noscript>
+<script>
+(()=>{
+'use strict';
+const root=document.getElementById('chi-studio-desk');
+const el=q=>root.querySelector(q);
+const box=el('#ca-content');
+const exampleDay='2027-01-05';
+const months='January February March April May June July August September October November December'.split(' ');
+const days='SUN MON TUE WED THU FRI SAT'.split(' ');
+const two=n=>String(n).padStart(2,'0');
+const plusDay=(v,n)=>{const d=new Date(v+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const month=(v)=>months[+v.slice(5,7)-1];
+const compact=v=>v.slice(5).replace('-','.');
+const longDate=v=>v.slice(-2)+' '+month(v)+' '+v.slice(0,4);
+const piece=(tag,cl='',txt)=>{const x=document.createElement(tag);if(cl)x.className=cl;if(txt!==undefined)x.textContent=txt;return x};
+const action=(text,doWhat,cl='',value='')=>{
+  const b=piece('button','cursor-interaction '+cl,text);b.type='button';b.dataset.do=doWhat;b.dataset.value=String(value);return b;
+};
+const group=(...buttons)=>{const d=piece('div','ca-buttons');d.append(...buttons);box.append(d);return d};
+const line=(a,b)=>{const d=piece('div','ca-row');d.append(piece('span','',a),piece('span','',b));box.append(d)};
+const headline=(t,cn)=>{const h=piece('h2','ca-subtitle',t);if(cn)h.append(piece('span','ca-secondary',cn));box.append(h)};
+const hint=t=>box.append(piece('p','ca-hint',t));
+const text=t=>box.append(piece('p','ca-short',t));
+const tasks=[
+ {id:1,date:exampleDay,time:'18:30',duration:25,label:'电路预习',display:'CIRCUIT PREP',step:'打开讲义，先试第一题。',note:true},
+ {id:2,date:exampleDay,time:'20:00',duration:15,label:'整理订阅',display:'RENEWALS',step:'看一下最近一笔自动续费。'},
+ {id:3,date:'2027-01-06',time:'18:30',duration:25,label:'信号与系统预习',display:'SIGNALS',step:'先试一道周期信号题。',note:true},
+ {id:4,deadline:true,date:'2027-01-07',time:'',label:'实习经历初稿',display:'INTERNSHIP',step:'写下一件你亲手解决的事。'},
+ {id:5,fixed:true,date:'2027-01-09',time:'14:00',duration:90,label:'设计展预约',display:'DESIGN FAIR',step:'出门前确认门票和入场时间。'}
+];
+let seq=6,day=exampleDay,view='home',stack=[],focusId=null,undo=null,notice='',destination='',draftPhoto='',reading=1;
+const library=[];
+const groups=[
+  ['2027',['year','study','career','grad']],
+  ['PERSONAL',['money','health','growth','journal']],
+  ['LIFESTYLE',['style','people','travel','living']]
+];
+const pages={};
+function page(id,en,zh,items,bg,sharing,links,group='顶栏入口'){
+  pages[id]={en,zh,items,bg,sharing,links,group};
+}
+page('year','Year Plan','年度规划',[
+  ['年度时间轴','把学期、考试、项目和假期放在同一条时间线上。'],
+  ['愿景板与愿望','图片、想体验的事、暂时没打算做的事。选了具体日期才会进日程。'],
+  ['从目标到本周','年度目标下接季度、月份和本周行动。每件事只保留一个可以马上开始的步骤。'],
+  ['阶段取舍','开学、考试、求职撞在一起时，先看硬性截止日期，再决定能往后移的事。'],
+  ['进展与回顾','保留实际完成的成果，按月和季度重新决定要继续、暂停或放弃的方向。']
+],'按已确认的时间汇总冲突，给出可调整的安排。你确认后才更新日程。','成绩来自学业页，面试来自校招页，申请节点来自申研页。复盘只写一份。',['home','study','choice','journal']);
+page('study','Academics','学业与 WAM',[
+  ['毕业 WAM 试算','用已确认的成绩及学分权重，比较不同目标分数所需的剩余平均分。'],
+  ['两学期成绩','按课查看已出分、剩余考核及预期区间。缺少权重时明确标出待补信息。'],
+  ['课程优先级','比较各门课的投入、考核占比和成绩变化，找出值得多花一晚的科目。'],
+  ['学业风险','分开标记考核要求、可能挂科和影响毕业的风险。待核对规则不做确定判断。'],
+  ['毕业核对','学分、必修课、毕业手续与典礼节点放在一起核对。']
+],'成绩变动后重算可达区间。首页只显示近期需要处理的风险，不重复整份成绩表。','在 STUDY DESK 做题、读讲义。这里只汇总已接入的进度和成绩，申研页复用同一份成绩。',['desk','grad','year']);
+page('career','Career','实习与校招',[
+  ['方向与能力差距','对照感兴趣的岗位要求，收藏行业动态，筛出想补的技能。'],
+  ['经历库与简历','把实习成果、项目贡献和具体例子存一次，再挑选内容生成不同方向的中英文简历。'],
+  ['投递与面试','从职位收藏到笔试、面试和结果。面试训练与复盘都挂在对应岗位下。'],
+  ['录用条件','分别填税前月薪、固定发薪月数、浮动奖金、股权和工作城市。'],
+  ['个人项目','合同、续约、拍摄和收入按需查看。作品照片放在个人造型档案。']
+],'面试撞上考试时提示冲突。个人项目不常驻首页，只显示你选中的安排或提醒。','求职和申研共用经历、简历素材与去向比较。约好的面试只需要登记一次。',['choice','grad','growth','style']);
+page('grad','Postgrad','研究生申请',[
+  ['院校与项目','比较不同院校的备选项目、入学条件、研究兴趣与申请时间。'],
+  ['导师与实验室','记录研究主题、吸引你的问题、匹配理由和想进一步了解的方向。'],
+  ['导师联系','草稿、发送时间、回复、下一次跟进。邮件由你确认后再发送。'],
+  ['申请材料','管理成绩单、推荐信、文书和截止日期，标出可以补强的经历或材料。'],
+  ['读研成本','区分学费、生活成本、已确认资助与尚未确定的奖学金，再看家庭需要承担的部分。']
+],'按项目汇总缺件和临近截止的事项。未确认的奖学金不会抵扣实际支出。','调用学业页的成绩、经历库的项目和财务页的预算。研究生与就业放进同一张比较表。',['choice','study','money','career']);
+page('money','Finances','财务与消费',[
+  ['学期可用余额','首页只看可自由支配金额、本月余额、下一笔资金预计到账时间和最近要付的钱。'],
+  ['年度与学期预算','按预算周期分配，先留出各课学费、房租、固定支出与应急储备，再看可调整的消费。'],
+  ['收支与订阅','快速记账、账单截图和批量导入，区分 AUD 与 RMB。管理收入、订阅续费和免费试用到期。'],
+  ['买之前','愿望清单、冷静期、购买动机和大额支出试算。查看已有搭配，减少重复购入。'],
+  ['买之后','退换货期限、退款状态、实际使用次数、单次成本、回购与避雷记录。'],
+  ['储蓄与报告','为旅行、毕业或喜欢的单品留钱。按月和年度回看支出趋势与使用满意度。']
+],'可用余额扣除必要支出后再估算。临近续费、退货到期或学期资金可能不足时，按偏好提醒。','衣橱和化妆台只引用商品资料与购买日期。旅行费用归入同一笔收支，避免重复扣款。',['style','travel','choice']);
+page('health','Wellbeing','健康与运动',[
+  ['睡眠与作息','记录实际睡眠和醒后感受，比较工作日与周末。可根据不同的日程记录睡前习惯。'],
+  ['今日精力','一键选择当前状态，查看哪些活动让你恢复或更累。低能量时只建议保留必要事项。'],
+  ['随心运动','攀岩线路、舞蹈编舞、徒步路线、跑步和运动灵感。想去就加入日程，跳过也不会欠下一次。'],
+  ['身体变化','按意愿观察力量、耐力、体态和运动后感受。不预设减重目标或打卡次数。'],
+  ['私人健康档案','经期、身体不适、饮食反应、过敏与不耐受、就医、用药和检查资料。由你决定记录范围。']
+],'有记录时才汇总睡眠与精力趋势。睡前提醒和运动邀请可关闭，不做诊断或身体评分。','只把你选择的精力状态用于排程。健康原始记录默认不提供给成长分析、周末推荐或共同日历。',['home','weekend','private']);
+page('growth','Growth','成长与探索',[
+  ['Capture · 随手记','留下一个想法、一次拖延的原因，或一个想弄明白的问题。与快速添加共用一份记录。'],
+  ['Explore · 认识自己','探索价值取舍、优势和方向变化。区分喜欢过程、期待结果和喜欢想象中的自己。'],
+  ['Explore · 行动实验','例如学习前先收拾房间，试几次后看开始时间和专注感。保留有效的启动方式，也记下无效的奖励。'],
+  ['Explore · 知识与实践','把感兴趣的技能、书单、论文和知识笔记组合成个人课程或小项目。'],
+  ['Reflect · 回看','比较判断、依据、反例和后来的选择。留意中断后怎么恢复，以及完成一件事对下一步的影响。']
+],'每周最多主动提一个可跳过的问题。规律只作待验证的观察，可修正、删除或暂停。','从日程读取获准使用的行动记录。私人日记另行授权。跨阶段的回看集中到「日记与复盘」。',['journal','year','private']);
+page('journal','Journal','日记与复盘',[
+  ['随手记','文字、照片、语音都可以。私人感受与普通生活照片分开保存。'],
+  ['探索','按意愿记录一件事带来的感受、反复出现的想法、个人边界与想放下的事。'],
+  ['决定与信件','保留做决定时的依据、后来的结果、写给未来的信和自己的生活原则。'],
+  ['周期回顾','周回顾、月度报告、季度方向调整共用已经选中的记录，无须再抄一遍。'],
+  ['2027 Wrapped','在年终回看学习、能力、选择、审美和生活片段。年初与现在可以并排看。']
+],'只汇总获准使用的材料，允许跳过任何周期。私人内容默认不进入报告，也不用于推断性格。','成长页负责提出问题和记录尝试。这里负责写下感受与回看过程，决定记录也可以从毕业比较进入。',['growth','choice','private']);
+page('style','Style','穿搭与美妆',[
+  ['Get Ready · 今日造型','按场合、地点、天气和心情组合衣服、妆发、鞋包与银饰。也可以自由拼搭或按需试穿。'],
+  ['Closet · 多地衣橱','按所在地逐步录入单品，记录利用率、洗护、闲置和搭配缺口。旅行箱可以直接选已有单品。'],
+  ['Beauty · 化妆台','彩妆、护理、试色、妆容组合、发型记录与回购评价。保留开封和到期日期。'],
+  ['Inspiration · 私人灵感','收下外部照片或 The Edit 里的整套造型、局部细节，标记喜欢欣赏或想亲自尝试。'],
+  ['Lookbook · 我的造型','记录实际穿搭、代表造型、日历、个人照片、作品集与社交媒体排版。'],
+  ['个人风格','色板、版型、参考人物、摄影构图、造型实验和季度变化。色彩测试作为参考，允许审美变化。']
+],'只从你选择的收藏与穿搭中归纳偏好。衣橱无需一次录完，不做颜值、身材或审美评分。','周刊收藏进入灵感库，穿过的造型才进入个人画册。购买记录连到财务，打包清单连到行程。',['edit','money','travel']);
+page('people','People','亲友与约会',[
+  ['恋爱时间轴','纪念日、共同回忆、想一起尝试的事和约会灵感。两个人的旅行沿用同一份行程。'],
+  ['共同时间','按各自所在时区查找双方方便的时间。'],
+  ['亲友与礼物','保存朋友喜好、重要经历、送过的礼物，以及随口提起的愿望。'],
+  ['生日与节日','公历、农历与适用节日分开选。可设置提前提醒、起草不同语言的祝福。'],
+  ['邀约与独处','约饭、攀岩、联系提醒和活动后感受。需要独处时允许留白，不给关系打分。']
+],'提醒按人开启，消息只生成草稿。没有联系记录不会被当成需要补做的任务。','只分享你逐项选中的日程。感情随笔留在私人日记，亲友资料不会自动对外发送。',['weekend','travel','private']);
+page('travel','Travel','旅行与体验',[
+  ['想去与想试','城市、酒店、景点、路线与新鲜体验。没有日期的收藏可以一直保留。'],
+  ['行程与预订','按行程管理交通、住宿、地图、预订、费用和同行安排。约定后的时间才放入日历。'],
+  ['旅行衣橱','从所在地的衣橱选单品，结合天气、天数和场景组成行李清单，保留需要落地再买的东西。'],
+  ['城市指南','按城市整理咖啡店、餐厅、展览和想再去的街区。'],
+  ['回忆地图','照片、共同经历、当天感受和喜欢的地点，可以按旅行或城市回看。']
+],'关联同一段行程的日期、预算和衣物。调整时间时先提示有冲突的安排，不擅自改期。','同一趟旅行可以同时查看日程、行李清单和账本。只分享你允许同行人看的部分。',['style','money','people','weekend']);
+page('living','Living','生活与收藏',[
+  ['居家整理','按区域收拾、换季、断舍离。先查看已有物品，再决定是否需要购买新的收纳工具。'],
+  ['数字整理','照片、电脑文件、邮件、旧笔记和未处理的清单。整理建议由你确认，不直接删除内容。'],
+  ['餐厅与咖啡店','保存喜欢的点单、回访意愿与饮食备注。按城市查找时沿用同一条地点记录。'],
+  ['娱乐与收藏','电影、音乐、书、展览和其他想看的内容。想深入学习的条目可以转到个人书单。'],
+  ['生活片段','保留喜欢的照片和日常瞬间，选择哪些素材能进入当月或年度回忆画册。']
+],'整理提醒按需启用。未看的电影、未去的店和没试过的体验不会出现在逾期清单。','与城市指南共享地点，与成长页共享书目。生活回顾只收录你选中的照片。',['travel','weekend','journal']);
+page('edit','The Edit','时尚周刊',[
+  ['Weekly Edition · 本周新刊','按品牌实际发布整理 Lookbook、广告大片、秀场、编辑大片、街拍、模特私服、妆发和配饰。'],
+  ['Explore · 自由浏览','在瀑布流里逐张看图。可喜欢、收藏、标记想穿、只看局部、用现有衣物复刻或减少类似内容。'],
+  ['Brand Archives · 品牌档案','按品牌、年份与季度看可用系列、往季经典和新锐设计师，补充设计、面料与剪裁背景。'],
+  ['Taste Profile · 审美积累','分开观察喜欢看、想试、真正穿过的造型。可翻阅月度偏好和新出现的色彩、廓形与质感。']
+],'每周按可用来源更新，品牌与探索比例可调。收藏保留来源、系列与季节，受限内容保留原文入口。','例如只喜欢造型里的银扣腰带，就只标记腰带。它进入「私人灵感」，不推断你喜欢整套，也不加入购物车。',['style','money','shared'],'每周精选');
+page('weekend','Weekend Edit','周末精选',[
+  ['What’s On · 城市活动','展览、演出、市集、时尚活动和附近可以临时参加的体验。'],
+  ['Solo · 一个人','咖啡店、散步、电影、家里能做的事。留在家里休息也是可选安排。'],
+  ['Together · 一起去','约会、朋友聚会或抱石。选好活动再决定是否邀请对方。'],
+  ['Outdoors · 动一动','按可用时间和意愿浏览徒步、舞蹈或攀岩。收藏和加入日程是两个独立动作。']
+],'临近周末时，按你允许使用的城市、空档、预算范围和精力状态做精选。忽略后不会追问。','地点只收一次，收藏后在城市指南能找到。明确加入日程后才占用时间，绝不自动发出邀约。',['travel','people','health','living'],'每周精选');
+page('choice','After Graduation','毕业去向对比',[
+  ['两条路线','国内校招与研究生申请并列看进度、待回复事项、截止日期和实际可选项。'],
+  ['工作的条件','把税前月薪、固定薪数、浮动收入与所在城市分开看，同时保留工作内容、发展空间和个人兴趣。'],
+  ['读研的条件','对照研究方向、导师、资助、家庭支出和毕业时间。把确定条件和假设分开。'],
+  ['机会成本','比较直接就业和继续深造的时间成本。未来行业和收入保留不确定性。'],
+  ['选择依据','保留当时最在意的因素、还缺的信息和你最后的决定，之后可以回看。']
+],'条件变化时只更新比较，不按单一数字替你选方向。','实习与校招、研究生申请各有一个入口，打开同一份比较。最终的决定与日记共用一条记录。',['career','grad','journal'],'校招与申研共用的二级页');
+page('home','Agenda','日程首页',[
+  ['选中日期','默认打开当地今天。点周历切换当天，月份入口用于跨周和跨月。'],
+  ['大便签','只突出一项当前任务、时间段和第一步。学习任务可以直接转到对应讲义。'],
+  ['之后的安排','今晚与本周后续按时间排好，保留真正的空闲。'],
+  ['改期与恢复','临时出门或精力不够时，先看替代时段。反复推迟时，可以缩小第一步或换开始方式。'],
+  ['完成与反馈','记下一项真实成果，短暂中断也能从上次停下的地方继续。']
+],'结合阶段重点、截止时间、可用时长和你选择的精力状态推荐下一步。重新排期先预览再确认。','顶部 CHI STUDIOS 回到这里。时间属于日程，内容保留在对应页面。点击 INDEX 可回到总目录。',['calendar','year','desk','health']);
+page('calendar','Calendar','日历与日期',[
+  ['月份选择','从 JANUARY 2027 跨月查找日期，也可以随时回到今天。'],
+  ['周历','点一天查看当前事项和一周余下的安排，切换后保留正在看的日期。'],
+  ['固定安排','考试、面试、航班和确认过的邀约优先保留原时间。'],
+  ['可调整安排','预习、整理和个人项目可以先找替代空档，再确认改期。']
+],'只核对时间冲突，不把想法、运动建议或未确定的邀请当成约定。','日历是日程的另一种查看方式。修改同一个事件后，原页面也显示新时间。',['home','add','year']);
+page('desk','Study Desk','学习工作台',[
+  ['课程内部','讲义、课程资料、题目、作业、考核和具体的复习过程留在独立工作台。'],
+  ['从首页开始','当前便签指向当天的学习内容，回来后保留原先查看的日期。'],
+  ['回到学业总览','CHI STUDIOS 只需要成绩、权重、进度、截止日期和下一步，保留工作台中的原始资料。'],
+  ['接入前','先用手动填写的成绩、链接和时间。缺少成绩或学分的部分留空。']
+],'接入后再按课程和考核标识更新同一条记录。当前目录稿未连接外部工作台。','首页看下一步，学业页看毕业进度。课程文件不用在两个地方各存一份。',['study','home','shared']);
+page('add','Add','快速添加',[
+  ['安排','选日期、时间和第一步，进入首页日程。可挂到课程、面试、旅行或其他具体事项上。'],
+  ['金额','快速记收支，只有选中购物或旅行时才关联对应记录。'],
+  ['收藏','图片和链接按内容收进灵感、想去的地方、书单或愿望清单。'],
+  ['随手记','留下想法、照片、语音或私人感受。默认不公开，也不会自动生成待办。']
+],'只展开当前类型需要的字段。可能重复的内容先提示，由你决定是否合并。','新增只负责收下内容。之后可从相应栏目找回，日程与档案共用同一条记录。',['home','money','style','journal']);
+page('background','Behind the Scenes','后台处理',[
+  ['需要时再算','成绩变动重算 WAM，账单变化重算余额，新增固定行程时检查日期冲突。'],
+  ['到时间再出现','用户设定的订阅、生日、到期或截止提醒进入首页。没有需要处理的事情就留空。'],
+  ['按周整理','时尚新刊与周末精选分别更新。每周最多主动提一个自我探索问题，可以跳过。'],
+  ['按阶段回看','使用允许汇总的成果和记录生成月、季、年度回顾，保留用户修正与删除的入口。'],
+  ['等你确认','调整日程、发出消息、分享资料、做毕业决定等操作始终停在建议或草稿。']
+],'这是拟议的运行方式。当前稿只展示目录关系，未设置提醒、抓取内容或连接账号。','所有计算从原记录取数，不需要专门建立跟踪页，也不需要重填一份日报。',['shared','private','home'],'目录说明');
+page('shared','One Record','记录共用',[
+  ['一门课','工作台保留学习资料，学业页引用权重与成绩，首页只看下一步，申研引用需要的成绩。'],
+  ['两种毕业选择','校招与申研共用经历素材和去向对比，分别管理各自流程。'],
+  ['一套造型','周刊图片进入灵感库。实际穿过的造型进入个人画册，买过的单品可连接一笔消费。'],
+  ['一次旅行','同一份行程给日历提供航班时间，给衣橱提供地点与天数，给预算汇总关联支出。'],
+  ['一次状态选择','精力值供当天日程和可选的周末建议使用。健康原始记录和私人感受留在原处。'],
+  ['一次回顾','同一份复盘可从年度规划、成长或日记找回。年终只选用你愿意保留的片段。']
+],'只传递下个页面用得上的字段。需要确认的变动先预览，来源未接入时明确显示缺失。','例子中的「毕业去向对比」可分别从两条路线进入，目录里没有重复的第三个入口。',['choice','edit','travel','private'],'目录说明');
+page('private','Privacy','隐私边界',[
+  ['本次预览','输入和图片仅在当前页面临时使用，刷新后恢复示例。Ask GPT 为本地模拟，未连接账号或个人日历。'],
+  ['可选分析','此版本不分析私人记录，也不会从浏览器向外发送输入内容。'],
+  ['对外分享','共同日历只包含手动选中的安排。邀约、邮件、祝福与其他消息由你确认发送。'],
+  ['阅读与购物','喜欢一张照片不等于要买。阅读、收藏和运动不设逾期、打卡或评分。']
+],'只在需要时询问对应权限。关闭联动后，其他栏目仍可单独使用。','共享行程只用你选中的内容。周末精选用预算范围和可用空档，无须读取完整账本或聊天记录。',['journal','health','people','shared'],'目录说明');
+
+const titles=Object.fromEntries(Object.entries(pages).map(([k,p])=>[k,[p.en,p.zh]]));
+const ordered=()=>tasks.filter(t=>!t.done).sort((a,b)=>(a.date+(a.time||'23:59')).localeCompare(b.date+(b.time||'23:59')));
+const todayTask=()=>ordered().find(t=>t.id===focusId&&t.date===day)||ordered().find(t=>t.date===day);
+const lookup=id=>tasks.find(t=>t.id===+id);
+const scheduleNames={1:'Circuit prep',2:'Review subscriptions',3:'Signals prep',4:'Internship draft',5:'Design fair'};
+let expandedAgenda=false;
+function renderIndex(){
+  const columns=el('#cs-columns');
+  if(columns.children.length)return;
+  let n=0;
+  groups.forEach(([title,keys],i)=>{
+    const groupEl=piece('section','cs-column'),h=piece('h2','cs-heading');
+    h.append(piece('span',i===0?'cs-ring':'',title));
+    const list=piece('div','cs-entries');
+    keys.forEach(key=>{
+      const btn=action('','go','cs-entry',key);
+      const number=piece('span','cs-num',two(++n));
+      number.setAttribute('aria-hidden','true');
+      const title=piece('span','cs-pagetitle');
+      title.append(piece('span','cs-en',pages[key].en),piece('span','cs-cn',pages[key].zh));
+      btn.append(number,title);list.append(btn);
+    });
+    groupEl.append(h,list);columns.append(groupEl);
+  });
+  const canvas=el('#ca-indexwire');
+  const ctx=canvas.getContext('2d');
+  if(ctx)ctx.drawImage(el('.ca-note .cs-wire'),0,0);
+}
+function renderSection(key){
+  const p=pages[key];
+  if(!p)return;
+  const direct=['choice','private','background','shared'].includes(key);
+  if(direct)headline(p.en,p.zh);
+  else renderPage(key);
+  const details=piece('div','cs-body ca-space');
+  const list=piece('div','cs-list'),aside=piece('div','cs-side');
+  p.items.forEach(([label,detail],i)=>{
+    const row=piece('div','cs-pair'),dl=piece('dl');
+    dl.append(piece('dt','',label),piece('dd','',detail));
+    row.append(piece('span','cs-num',two(i+1)),dl);list.append(row);
+  });
+  for(const [a,b] of [[direct?'说明':'后台处理',p.bg],[direct?'应用场景':'记录共用',p.sharing]]){
+    const info=piece('div');
+    info.append(piece('h3','',a),piece('p','',b));aside.append(info);
+  }
+  const links=piece('div','cs-related cs-legend');
+  for(const link of p.links){
+    const keyAction=['home','calendar','desk','add'].includes(link)?link:'go';
+    links.append(action(pages[link].zh,keyAction,'',link));
+  }
+  aside.append(links);details.append(list,aside);
+  if(direct)box.append(details);
+  else{
+    const d=piece('details','ca-fold');
+    d.append(piece('summary','cursor-interaction','栏目设计预览'),details);box.append(d);
+  }
+}
+function renderList(task){
+  const rail=el('#ca-later');rail.replaceChildren();
+  const same=ordered().filter(t=>t!==task&&t.date===day);
+  const upcoming=ordered().filter(t=>t.date>day);
+  const today=ordered().filter(t=>t.date===day);
+  const allEvening=today.every(t=>!t.time||mins(t.time)>=1020);
+  function entry(t,later){
+    const b=action('','select','ca-later',t.id);
+    const tag=t.deadline?'DUE':(t.time||'All day');
+    b.append(piece('time','',later?compact(t.date):tag),piece('span','',scheduleNames[t.id]||t.label));
+    if(later)b.append(piece('small','',tag));
+    b.setAttribute('aria-label',t.label+' '+compact(t.date)+' '+tag);rail.append(b);
+  }
+  if(today.length){
+    rail.append(piece('h2','',allEvening?'TONIGHT':'TODAY'));
+    same.forEach(t=>entry(t,false));
+    const end=Math.max(0,...today.filter(a=>a.time).map(a=>mins(a.time)+(a.duration||0)));
+    if(end>0&&end<1440&&today.every(t=>!t.time||t.duration)){
+      const free=piece('p','ca-later ch-free');
+      free.append(piece('time','',stamp(end)),piece('span','','Free time'));rail.append(free);
+    }else if(!same.length)rail.append(piece('p','ca-hint','没有其他安排'));
+  }
+  if(upcoming.length){
+    const until=plusDay(day,(7-new Date(day+'T12:00:00Z').getUTCDay())%7);
+    const items=expandedAgenda?upcoming:upcoming.slice(0,3);
+    rail.append(piece('h2',today.length?'ch-nextday':'',items.every(t=>t.date<=until)?'LATER THIS WEEK':'COMING UP'));
+    items.forEach(t=>entry(t,true));
+    if(upcoming.length>3)rail.append(action(expandedAgenda?'收起':'另有 '+(upcoming.length-3)+' 项','more-days','ch-more'));
+  }else if(!today.length){
+    rail.append(piece('h2','','THIS WEEK'),piece('p','ca-hint','接下来没有安排。'));
+  }
+}
+const timeLine=t=>{
+  if(!t.time)return 'All day';
+  if(!t.duration)return t.time;
+  const mins=+t.time.slice(0,2)*60+(+t.time.slice(3))+t.duration;
+  return t.time+' — '+two(Math.floor(mins/60)%24)+':'+two(mins%60);
+};
+function renderHome(){
+  const week=el('.ca-week');week.replaceChildren();
+  const first=plusDay(day,-((new Date(day+'T12:00:00Z').getUTCDay()+6)%7));
+  for(let i=0;i<7;i++){
+    const date=plusDay(first,i),b=action('','day','',date);
+    b.setAttribute('aria-label',longDate(date));b.setAttribute('aria-pressed',String(date===day));
+    b.append(piece('span','ca-dow',days[(i+1)%7]+' '),piece('span','',date.slice(-2)));week.append(b);
+  }
+  el('.ca-date').textContent=longDate(day);
+  el('.ca-date').setAttribute('aria-label',longDate(day)+'，选择日期');
+  const t=todayTask(),done=tasks.some(t=>t.done&&t.date===day);
+  el('.ca-time').textContent=t?timeLine(t):'';
+  const name=el('.ca-headline');
+  name.className='ca-headline'+(t&&!t.display?' ca-chinese'+(t.label.length>9?' ca-long':''):'');
+  name.textContent=t?(t.display||t.label):done?'ALL DONE':'FREE TIME';
+  el('.ca-step').textContent=t?t.step:done?'今天的安排已完成。':'这一天还没有安排。';
+  const bar=el('.ca-note-actions');
+  bar.replaceChildren();
+  if(t){
+    if(t.fixed){
+      bar.append(action('查看行程 ↗','go','ca-solid','travel'));
+    }else{
+      bar.append(t.note?action('OPEN NOTES ↗','open-note','ca-solid',t.id):action('完成','finish','ca-solid',t.id));
+      if(!t.deadline)bar.append(action('改期','move','ca-light',t.id));
+      else bar.append(action('帮我开头','starter','ca-light',t.id));
+    }
+  }else bar.append(action('＋ ADD','add','ca-solid'));
+  renderList(t);
+  showAdvice();
+}
+function classify(input,photo=false,when=day) {
+  const s=input.trim();
+  if(photo)return {type:'style',label:s||'穿搭灵感'};
+  const dateWord=s.match(/今天|今晚|明天|明早|明晚|后天|后晚/);
+  const clock=s.match(/(凌晨|早上|上午|中午|下午|傍晚|晚上|今晚|明晚|后晚|明早|早|晚)?\s*(\d{1,2})\s*(?:[:：]([0-5]\d)|[点时](半|[0-5]?\d分?)?)/);
+  if(dateWord||clock){
+    const date=plusDay(when,dateWord&&dateWord[0].startsWith('明')?1:dateWord&&dateWord[0].startsWith('后')?2:0);
+    let time='',label=s;
+    if(clock){
+      let hour=+clock[2];
+      if(hour>23)return {type:'journal',label:s};
+      if(/晚|下午|中午|傍晚/.test(clock[1]||'')&&hour>0&&hour<12)hour+=12;
+      const minute=clock[3]||(clock[4]==='半'?30:(clock[4]||'0').replace('分',''));
+      time=two(hour)+':'+two(+minute);
+      label=label.replace(clock[0],' ');
+    }
+    if(dateWord)label=label.replace(dateWord[0],' ');
+    label=label.trim().replace(/^[，,、\s]+/,'');
+    if(label)return {type:'event',label,date,time};
+  }
+  const amount=s.match(/(?:A\$|AU\$|AUD|CNY|RMB|[¥￥])\s*(\d+(?:\.\d{1,2})?)|(\d+(?:\.\d{1,2})?)\s*(澳元|澳币|澳刀|AUD|人民币|CNY|RMB|元|块钱|块)/i);
+  if(amount&&!/想买|预算|考虑|计划|大概|要不要/.test(s)){
+    const cur=/澳|A(U)?\$|AUD/i.test(amount[0])?'AUD':'CNY';
+    const income=/收入|到账|报销|退款|工资|赚了/.test(s);
+    return {type:'money',label:s.replace(amount[0],' ').trim()||(income?'收入':'支出'),cents:Math.round(100*Number(amount[1]||amount[2])),cur,income};
+  }
+  return {type:'journal',label:s};
+}
+const currency=(cur,cents)=>(cur==='AUD'?'A$':'¥')+(cents/100).toFixed(2).replace(/\.00$/,'');
+const preview=r=>r.type==='event'?'日程 · '+compact(r.date)+' '+(r.time||'全天'):r.type==='money'?'账本 · '+(r.income?'收入 ':'支出 ')+currency(r.cur,r.cents):r.type==='style'?'穿搭灵感':'随手记';
+const releaseDraft=()=>{if(draftPhoto)URL.revokeObjectURL(draftPhoto);draftPhoto=''};
+const currentDraft=()=>classify(el('#ca-input').value,!!draftPhoto);
+function syncDraft(){
+  const input=el('#ca-input');if(!input)return;
+  const filled=input.value.trim().length>0||!!draftPhoto;
+  el('#ca-save').disabled=!filled;
+  el('#ca-recognized').textContent=filled?preview(currentDraft()):'';
+  el('#ca-examples').hidden=filled;
+}
+function renderAdd(){
+  headline('Add');
+  const form=piece('form');form.id='ca-form';
+  const fld=piece('div','ca-field'),input=piece('input');
+  input.type='text';input.id='ca-input';input.autocomplete='off';input.maxLength=160;
+  input.setAttribute('aria-label','记一笔钱、加个日程或留下想法');
+  input.placeholder='写一句，或选一张图';
+  const photo=action('','photo','ca-photo');
+  photo.setAttribute('aria-label','选择一张穿搭灵感图');
+  photo.append(piece('span','ca-under','图片'));
+  const file=piece('input');file.type='file';file.accept='image/*';file.hidden=true;file.id='ca-picture';
+  const photoArea=piece('div');photoArea.id='ca-thumb-area';
+  const problem=piece('p','ca-warn');problem.setAttribute('role','alert');
+  const removePicture=()=>{
+    releaseDraft();photoArea.replaceChildren();input.placeholder='写一句，或选一张图';file.value='';syncDraft();
+  };
+  file.addEventListener('change',()=>{
+    const f=file.files&&file.files[0];if(!f)return;
+    problem.textContent='';
+    if(!f.type.startsWith('image/')){problem.textContent='请选一张照片。';return}
+    removePicture();
+    const img=piece('img','ca-thumb');img.alt='本次选择的穿搭图片';
+    try {draftPhoto=URL.createObjectURL(f)} catch {problem.textContent='当前预览无法读取照片，可以先记下文字。';return}
+    const url=draftPhoto;img.onerror=()=>{if(url===draftPhoto&&view==='add'){removePicture();problem.textContent='这张照片未能显示，换一张试试。'}};
+    img.src=url;
+    input.placeholder='可以补一句喜欢的细节';
+    const remove=piece('button','cursor-interaction ca-under','移除图片');remove.type='button';remove.onclick=removePicture;
+    photoArea.append(img,remove);syncDraft();
+  });
+  input.addEventListener('input',syncDraft);
+  const samples=piece('div','ca-samples');samples.id='ca-examples';
+  samples.append(piece('span','','试试'),action('咖啡 28 元','sample','','咖啡 28 元'),action('明晚 7 点抱石','sample','','明晚 7 点抱石'));
+  const controls=piece('div','ca-buttons ca-split');
+  const status=piece('span','ca-hint ca-field-static');status.id='ca-recognized';status.setAttribute('aria-live','polite');
+  const btn=piece('button','ca-solid cursor-interaction','保存');btn.id='ca-save';btn.type='submit';btn.disabled=true;
+  controls.append(status,btn);fld.append(input,photo,file);form.append(fld,problem,photoArea,samples,controls);
+  form.addEventListener('submit',e=>{
+    e.preventDefault();if(btn.disabled)return;
+    const record=currentDraft(),id=seq++;
+    if(record.type==='event'){
+      const t={id,date:record.date,time:record.time,label:record.label,step:record.time?'已安排在 '+compact(record.date)+'。':'全天安排'};
+      tasks.push(t);
+      report('已加入'+preview(record),'task:'+id,()=>{tasks.splice(tasks.indexOf(t),1)});
+    }else{
+      record.photo=draftPhoto;draftPhoto='';record.id=id;record.date=day;library.unshift(record);
+      report('已存入'+preview(record),record.type,()=>{library.splice(library.indexOf(record),1);if(record.photo)URL.revokeObjectURL(record.photo)});
+    }
+  });
+  box.append(form);
+
+
+  input.focus({preventScroll:true});
+}
+const mins=x=>x?Number(x.slice(0,2))*60+Number(x.slice(3)):0;
+const stamp=n=>two(Math.floor(n/60)%24)+':'+two(n%60);
+const clashWith=(t,date,time)=>ordered().find(a=>a!==t&&a.date===date&&time&&a.time&&mins(a.time)<mins(time)+durationOf(t)&&mins(time)<endOf(a));
+const ask=el('#ch-prompt'),ideas=el('#ch-ideas'),reply=el('#ch-reply');
+function setIdeas(open){
+  ideas.hidden=!open;el('.ch-ask-label').setAttribute('aria-expanded',String(open));
+}
+let plan=null;
+const durationOf=t=>t.duration||25;
+const dateLabel=(date,from=day)=>date===from?'今天':date===plusDay(from,1)?'明天':date===plusDay(from,2)?'后天':(+date.slice(5,7))+' 月 '+(+date.slice(8))+' 日';
+const endOf=t=>mins(t.time)+durationOf(t);
+const timeSpan=s=>s.time+' — '+stamp(mins(s.time)+s.length);
+const fullyBooked=date=>ordered().some(a=>a.date===date&&a.fixed&&!a.time);
+const period=(start)=>start<720?'上午':start<1080?'下午':'晚上';
+function slotDay(s){
+  const d=dateLabel(s.date),m=mins(s.time);
+  if(m>=1080&&d==='今天')return '今晚';
+  if(m>=1080&&d==='明天')return '明晚';
+  return d+period(m);
+}
+function findOpening(t,opts={}){
+  const length=opts.length||durationOf(t);
+  const start=opts.from||0,limit=opts.only?start:10;
+  const previous=opts.exclude||[];
+  for(let step=start;step<=limit;step++){
+    const date=plusDay(t.date,step);
+    if(fullyBooked(date))continue;
+    const other=ordered().filter(x=>x!==t&&x.date===date&&x.time);
+    const last=date===exampleDay?1215:1290;
+    const minStart=step===0&&t.time?mins(t.time)+5:0;
+    let begin=step===0&&t.time?mins(t.time)+30:1110;
+    if(opts.after!==undefined&&step===start)begin=opts.after;
+    if(opts.early&&step===start)begin=9*60;
+    if(opts.earlier&&step===0&&t.time)begin=Math.max(8*60,mins(t.time)-60);
+    else begin=Math.max(begin,minStart);
+    let stop=opts.early?720:opts.earlier&&!step&&t.time?mins(t.time)-5:last;
+    if(opts.after!==undefined&&step===start&&opts.after>=last)stop=Math.min(1380,opts.after+length);
+    const trials=[];
+    for(let n=begin;n+length<=stop;n+=5)trials.push(n);
+    for(const n of trials){
+      if(step===0&&t.time&&n===mins(t.time))continue;
+      if(previous.some(v=>v.date===date&&Math.abs(mins(v.time)-n)<25))continue;
+      const busy=other.some(a=>{
+        const gap=a.note&&t.note?15:5;
+        return n<endOf(a)+gap&&n+length>mins(a.time)-gap;
+      });
+      if(busy)continue;
+      return {date,time:stamp(n),length};
+    }
+  }
+  return null;
+}
+function explainSlot(t,s,opts){
+  const here=ordered().filter(a=>a!==t&&a.date===s.date&&a.time);
+  const start=mins(s.time),end=start+s.length;
+  const following=here.find(a=>mins(a.time)>=end);
+  const before=here.filter(a=>endOf(a)<=start).pop();
+  const shortLabel=a=>(a.subject||a.id)===3?'信号预习':a.label.length<=8?a.label:'上一项';
+  if(opts.cut)return '今天只'+firstStep(t)+'。剩下 '+s.length+' 分钟，'+slotDay(s)+' '+s.time+' 接着做。';
+  if(opts.explicit&&opts.after!==start&&s.date===plusDay(t.date,opts.from||0)){
+    const c=here.find(a=>opts.after<endOf(a)+5&&opts.after+s.length>mins(a.time)-5);
+    if(c)return stamp(opts.after)+' 和「'+shortLabel(c)+'」撞了。等它结束，休息 '+(start-endOf(c))+' 分钟再开始。';
+  }
+  if(before&&start-endOf(before)<=75){
+    return (opts.rest&&s.date!==day?'今晚先休息。':'')+shortLabel(before)+' '+stamp(endOf(before))+' 结束，中间留 '+(start-endOf(before))+' 分钟。';
+  }
+  if(following&&mins(following.time)-end<=120){
+    const gap=mins(following.time)-end;
+    const pre=t.time&&s.date===t.date&&start-mins(t.time)===30?'先歇半小时。':'';
+    return pre+'做完还能空出 '+gap+' 分钟，'+following.time+' 照常'+shortLabel(following)+'。';
+  }
+
+  if(s.date===t.date&&t.time&&start>mins(t.time))return '先空出 '+(start-mins(t.time))+' 分钟，再完整做完这一项。其他安排不用动。';
+  return (opts.rest?'今晚先休息。':'')+'这段时间能连续空出 '+s.length+' 分钟，其他安排保持原样。';
+}
+function firstStep(t){
+  switch(t.subject||t.id){
+    case 1:return t.subject?'把刚才的电路图算完':'画出两个电阻串联的电路图';
+    case 2:return '查最近一笔自动续费';
+    case 3:return '圈出式子里的角频率';
+    case 4:return '写下实习里处理过的一个问题';
+    default:return '做最小的一步';
+  }
+}
+function propose(t,opts={}){
+  const s=findOpening(t,opts);
+  if(!s){
+    plan={kind:'none',id:t.id,when:'原安排保留',headline:'没有合适的空档',message:'这个时段没有足够的连续空闲时间。可以让我换一天找。'};
+  }else{
+    const split=!!opts.cut;
+    plan={kind:split?'split':'move',id:t.id,slot:s,opts,
+      when:split?'分两次完成':slotDay(s)+'  ·  '+compact(s.date),
+      headline:split?'先做 '+opts.cut+' 分钟':timeSpan(s),
+      message:explainSlot(t,s,opts)};
+  }
+  showAdvice();
+}
+function discardAdvice(){
+  plan=null;ask.value='';setIdeas(false);
+}
+function showAdvice(){
+  const t=todayTask();
+  reply.replaceChildren();
+  el('.ca-note').setAttribute('data-help',String(!!plan));
+  reply.hidden=!plan;
+  ask.placeholder=plan?'说说你的要求…':'临时有变化？';
+  if(!plan)return;
+  const top=piece('div','ch-topline'),caption=piece('span');
+  caption.append(piece('b','','GPT'),piece('span','',t?t.label+(t.time?' · 原定 '+t.time:''):'日程建议'));
+  const close=action('×','dismiss','ch-close');
+  close.setAttribute('aria-label','关闭建议，保留原安排');
+  top.append(caption,close);
+  const controls=piece('div','ch-confirm');
+  if(plan.kind==='move'||plan.kind==='split'){
+    controls.append(action(plan.kind==='move'?'就这样改':'按这个安排','accept','ca-solid'),action('换一个','alternative','ca-light'));
+    if(plan.kind==='move')controls.append(action('自选','manual','ch-manual'));
+  }else if(plan.kind==='step'&&t){
+    controls.append(t.note?action('打开讲义 ↗','open-note','ca-solid',t.id):action('知道了','dismiss','ca-solid'));
+    if(!t.deadline&&!t.fixed)controls.append(action('改期','move','ca-light',t.id));
+  }else if(plan.kind==='none'&&t){
+    controls.append(action('换一天','try-next','ca-solid'),action('自选','manual','ch-manual'));
+  }else{
+    controls.append(action('回到便签','dismiss','ca-solid'));
+  }
+  reply.append(top,piece('p','ch-when',plan.when),piece('h2','ch-slot'+(plan.kind==='move'?'':' ch-smalltitle'),plan.headline),piece('p','ch-benefit',plan.message),controls);
+}
+function answer(kind,when,headline,message){
+  const t=todayTask();plan={id:t&&t.id,kind,when,headline,message};showAdvice();
+}
+function readHour(q){
+  const r=q.match(/(凌晨|上午|早上|下午|傍晚|晚上|明晚|今晚|后晚|下午|中午|明早|早|晚)?\s*(二十[一二三]?|十[一二三四五六七八九]?|[零一二两三四五六七八九]|\d{1,2})\s*(?:[:：]([0-5]\d)|点(半|[0-5]?\d分?)?)/);
+  if(!r)return;
+  const zh='零一二三四五六七八九',n=r[2].replace('两','二');
+  const toN=c=>c?zh.indexOf(c):0;
+  let hour=/^\d+$/.test(n)?+n:n.includes('十')?(toN(n.split('十')[0])||1)*10+toN(n.split('十')[1]):toN(n);
+  if(hour>23)return;
+  if((/晚|下午|傍晚/.test(r[1]||'')||(!r[1]&&hour<11&&hour>0))&&hour<12)hour+=12;
+  const m=r[3]||(r[4]==='半'?'30':(r[4]||'0').replace('分',''));
+  return hour*60+Number(m);
+}
+function advise(input){
+  const q=String(input||'').trim(),t=todayTask();
+  ask.value='';setIdeas(false);
+  if(!q){setIdeas(true);return}
+  if(/取消|不用了|不改|算了|原计划/.test(q)){discardAdvice();showAdvice();return}
+  if(!t){
+    const next=ordered().find(e=>e.date>day);
+    return answer('info','当天没有待办','这段时间留空',next?'下一项是 '+compact(next.date)+' 的「'+next.label+'」。':'可以把时间留给自己。');
+  }
+  if(/还有什么|还有啥|有什么安排|日程|下一项|接下来|还有多久|几点空/.test(q)){
+    const remaining=ordered().filter(a=>a.date===day&&a!==t);
+    return answer('info',longDate(day),'当天安排',remaining.length?'除了「'+t.label+'」，还有'+remaining.slice(0,3).map(a=>(a.time||'全天')+' '+a.label).join('、')+'。':'今天只剩「'+t.label+'」。');
+  }
+  if(t.fixed)return answer('info','已确认的行程','保留预约时间','入场时间是 '+t.time+'。可以提前确认门票和路线。');
+  if(t.deadline&&!/开始|第一步|开头|怎么写/.test(q))return answer('step','保留截止日','先写一句话','先写「我在实习中解决了……」，补上一个具体例子。截止日保持不变。');
+  if(/开始|开头|第一步|怎么写|怎么做|不会|没动力|帮我拆|太难|不想动|先做什么|做哪|提示|拆小|卡住|从哪/.test(q)){
+    const start=(t.subject||t.id)===1?'先在纸上写下 2 kΩ 和 4 kΩ，再用一条线把它们串起来。先不算电流。':'先'+firstStep(t)+'。做完这一步，再决定要不要继续。';
+    return answer('step','保留原时间','先用两分钟',start);
+  }
+  const cutMatch=q.match(/(\d{1,2}|五|十|十五|二十)\s*(?:分(?:钟)?|min)/i);
+  if(cutMatch&&(/只有|只能|就剩|只剩|能学|剩下/.test(q)||!/晚|推|之后|以后|延|过|等/.test(q))){
+    const cut=Number(cutMatch[1])||({五:5,十:10,十五:15,二十:20}[cutMatch[1]]);
+    if(cut>0&&cut<durationOf(t)&&t.time&&t.note){
+      return propose(t,{from:1,cut,length:durationOf(t)-cut});
+    }
+    return answer('step','先做一步','从这里开始','先'+firstStep(t)+'。这一步做完就可以停。');
+  }
+  if(/换一个|再换|另一个|换个时间|不合适|再来一个/.test(q)&&plan&&plan.slot){alternative();return}
+  const rest=/太累|好累|困了|累了|有点累|很累|休息|没状态|不想|没精力|做不了|不舒服|不做|不学|不行|出门|出去了|出去玩|有约|加班|没空|腾空/.test(q);
+  const explicit=readHour(q);
+  const isTomorrow=/明天|明晚|明早|明日/.test(q),isAfter=/后天|后晚/.test(q);
+  const shiftMatch=q.match(/(?:推迟|推后|晚|延后|延迟|挪后|延|等)\s*(\d+)\s*分/);
+  if(rest||isTomorrow||isAfter||explicit!==undefined||shiftMatch||/改期|挪|往后|后移|推后|推迟|晚点|晚一|再晚|提前|早点|早一|换天|换个|重排|重约|换到|帮我排|调整|改天|安排一下|改一下|改时间|重新安排|下班|reschedule/i.test(q)){
+    const opts={};
+    if(rest)opts.rest=true;
+    if(isAfter)opts.from=2;
+    else if(isTomorrow||/改天|换天/.test(q)||rest&&explicit===undefined)opts.from=1;
+    if(isTomorrow||isAfter)opts.only=true;
+    if(rest&&isTomorrow&&/明天也|明晚也|明天不|明天没空/.test(q)){opts.from=2;opts.only=false}
+    if(explicit!==undefined){opts.after=explicit;opts.explicit=true}
+    else if(/上午|早上|明早/.test(q))opts.early=true;
+    else if(/提前|早点|早一/.test(q))opts.earlier=true;
+    if(shiftMatch&&t.time&&!opts.from)opts.after=mins(t.time)+Number(shiftMatch[1]);
+    if(plan&&plan.slot&&/再晚|晚一点|再往后/.test(q)&&!opts.from){
+      opts.from=Math.round((Date.parse(plan.slot.date)-Date.parse(day))/86400000);
+      opts.after=mins(plan.slot.time)+30;
+    }
+    return propose(t,opts);
+  }
+  answer('info','Ask GPT · 交互示例','可以这样问','这是本地模拟。试试「今晚不想学了」「只有 10 分钟」或「怎么开始」。');
+}
+function alternative(){
+  const t=todayTask(),p=plan;if(!t||!p||!p.slot)return;
+  const opts={...p.opts,exclude:[...(p.opts.exclude||[]),p.slot]};
+  if(!opts.only){
+    const current=Math.round((Date.parse(p.slot.date)-Date.parse(t.date))/86400000);
+    opts.from=current+1;delete opts.after;delete opts.earlier;
+    if(!findOpening(t,opts))opts.from=p.opts.cut?1:0;
+  }
+  propose(t,opts);
+}
+function applyAdvice(){
+  const p=plan,t=todayTask();
+  if(!p||!p.slot||!t||t.id!==p.id||t.deadline||t.fixed)return;
+  const s=p.slot;
+  if(p.kind==='move'){moveTo(s.date,s.time);return}
+  if(p.kind!=='split')return;
+  const old={...t};
+  const follow={...t,id:seq++,subject:t.subject||t.id,label:t.label+' · 续',date:s.date,time:s.time,duration:s.length,step:(t.subject||t.id)===1?'接着上次的电路图，算出回路电流。':'接着算出信号的周期。'};
+  t.duration=p.opts.cut;t.step='先'+firstStep(t)+'。';t.firstPart=true;follow.firstPart=false;
+  tasks.push(follow);
+  report('先做 '+t.duration+' 分钟，余下 '+s.length+' 分钟已排到'+slotDay(s)+' '+s.time,'task:'+follow.id,()=>{
+    tasks.splice(tasks.indexOf(follow),1);delete t.firstPart;Object.assign(t,old);day=t.date;focusId=t.id;
+  });
+}
+el('#ch-form').addEventListener('submit',e=>{e.preventDefault();advise(ask.value);if(plan)ask.blur()});
+ask.addEventListener('focus',()=>{setIdeas(!ask.value.trim())});
+ask.addEventListener('input',()=>{setIdeas(!ask.value.trim())});
+root.addEventListener('focusin',event=>{
+  if(!el('.ch-ask').contains(event.target))setIdeas(false);
+});
+let pickedSlot=null;
+function renderDate(reschedule){
+  const task=todayTask();
+  if(reschedule&&task){
+    headline('Reschedule',task.label);
+  }else headline('Calendar','跳到指定日期');
+  const fields=piece('div','ca-fields');
+  function field(type,label,value){
+    const l=piece('label','',label),input=piece('input');input.type=type;input.value=value;
+    if(type==='date'){input.min='2000-01-01';input.max='2100-12-31'}
+    input.id='ca-'+type;l.append(input);fields.append(l);return input;
+  }
+  field('date','日期',reschedule&&pickedSlot?pickedSlot.date:day);
+  if(reschedule)field('time','时间',pickedSlot?pickedSlot.time:task.time);
+  box.append(fields);
+  const custom=action(reschedule?'确认改期':'查看日程','confirm-date','ca-solid');
+  const buttons=group(custom);
+  if(!reschedule)buttons.append(action('回到 1 月 5 日','example','ca-under'));
+  const warning=piece('p','ca-warn ca-space');warning.setAttribute('role','alert');warning.id='ca-conflict';box.append(warning);
+}
+function moveTo(date,time){
+  const t=todayTask();if(!t||t.fixed||t.deadline)return;
+  const clash=clashWith(t,date,time);
+  if(clash){
+    const msg=el('#ca-conflict');
+    if(msg)msg.textContent='和「'+clash.label+'」时间重叠，换一个时间试试。';
+    else propose(t,{exclude:[{date,time}]});
+    return;
+  }
+  if(t.time===time&&t.date===date){back();return}
+  const old={date:t.date,time:t.time,step:t.step};t.date=date;t.time=time;
+  if(t.id>=6&&!t.subject)t.step=time?'已安排在 '+compact(date)+'。':'全天安排';
+  report('已将「'+t.label+'」改到 '+compact(date)+' '+(time||'全天'),'task:'+t.id,()=>{Object.assign(t,old);day=old.date;focusId=t.id});
+}
+function renderNotes(task){
+  const cir=(task.subject||task.id)===1;
+  headline(cir?'Circuit Prep':'Signals',task.label+' · 练习示例');
+  if(task.firstPart){
+    text(cir?'只画图。把 12 V 电源、2 kΩ 电阻和 4 kΩ 电阻串联成一个闭合回路。':'只看式子 x(t) = cos(4πt)，圈出乘在 t 前面的数。');
+    const follow=ordered().find(a=>a.subject===(task.subject||task.id)&&a.id!==task.id);
+    if(follow)line(compact(follow.date)+'　'+follow.time,follow.step);
+    if(!task.done)group(action('这一步完成了','finish','ca-solid',task.id),action('稍后继续','back','ca-light'));
+    else group(action('回到日程','home','ca-solid'));
+    return;
+  }
+  text(cir?'12 V 电源接入两个串联电阻，阻值分别为 2 kΩ 和 4 kΩ。回路电流是多少？':'对于 x(t) = cos(4πt)，它的最小正周期是多少？');
+  const d=piece('details','ca-fold');d.append(piece('summary','cursor-interaction','查看思路'),piece('p','',cir?'串联总电阻为 6 kΩ。根据 I = V / R，电流为 2 mA。':'角频率为 4π，代入 T = 2π / (4π)，得到 0.5 秒。'));box.append(d);
+  if(!task.done)group(action('完成','finish','ca-solid',task.id),action('稍后继续','back','ca-light'));
+  else group(action('回到日程','home','ca-solid'));
+}
+function renderPage(key){
+  const [en,zh]=titles[key],entries=library.filter(r=>r.type===key);
+  headline(en,zh);
+  if(key==='study'){
+    line('毕业 WAM','展开试算，输入成绩和学分');
+    const next=ordered().find(t=>t.note);
+    if(next){
+      line('下一项',compact(next.date)+'　'+next.label);
+      group(action('打开讲义 ↗','open-note','ca-solid',next.id));
+    }else hint('示例练习已完成。');
+    const d=piece('details','ca-fold');
+    d.append(piece('summary','cursor-interaction','毕业成绩试算'));
+    const fields=piece('div','ca-fields');
+    const out=piece('p','ca-hint');out.setAttribute('aria-live','polite');
+    const inputs=['当前 WAM','已计入学分','剩余计分学分'].map((nm,i)=>{
+      const l=piece('label','',nm),x=piece('input');x.type='number';x.min=i===0?'0':'0.01';x.step='any';if(!i)x.max='100';
+      x.style.width='8em';x.inputMode='decimal';l.append(x);fields.append(l);return x;
+    });
+    function recalc(){
+      if(inputs.some(i=>!i.value||!i.validity.valid)){out.textContent='按学分加权试算，仅供预估。';return}
+      const [v,a,b]=inputs.map(i=>Number(i.value));
+      out.textContent=[60,70,80].map(goal=>{
+        const r=(goal*(a+b)-v*a)/b;
+        return goal+' 分目标'+(r>100?'按当前权重无法达到':r<=0?'已满足均分要求':'需余下平均 '+(Math.ceil(r*10)/10).toFixed(1));
+      }).join('　·　');
+    }
+    inputs.forEach(i=>i.addEventListener('input',recalc));recalc();d.append(fields,out);box.append(d);
+  }else if(key==='money'){
+    if(!entries.length)hint('本次试用还没有收支。');
+    for(const c of ['CNY','AUD']){
+      const ls=entries.filter(r=>r.cur===c);
+      if(!ls.length)continue;
+      const total=ls.filter(r=>!r.income).reduce((sum,r)=>sum+r.cents,0);
+      line('已记支出 · '+c,currency(c,total));
+      for(const r of ls)line(compact(r.date)+'　'+r.label,(r.income?'+ ':'− ')+currency(c,r.cents));
+    }
+    group(action('记一笔','add','ca-solid'));
+  }else if(key==='style'){
+    if(entries.length){
+      const gallery=piece('div','ca-gallery');
+      for(const r of entries){
+        const img=piece('img');img.alt=r.label;img.src=r.photo;
+        const f=piece('figure');f.append(img,piece('figcaption','',r.label));gallery.append(f);
+      }
+      box.append(gallery);
+    }else hint('把喜欢的照片和想尝试的细节放在一起。');
+    group(action('存一张图','add-image','ca-solid'),action('The Edit ↗','go','ca-under','edit'));
+  }else if(key==='journal'){
+    if(!entries.length)hint('本次试用还没有随手记。');
+    for(const r of entries)line(r.label,compact(r.date));
+    group(action('写一句','add','ca-solid'));
+  }else if(key==='year'){
+    for(const [a,b] of [['Q1','选定一个学期目标'],['Q2','回顾学习进度'],['Q3','更新作品集'],['Q4','年度回顾']])line(a,b);
+    group(action('看学业进度 ↗','go','ca-under','study'));
+  }else if(key==='career'||key==='grad'){
+    const job=key==='career';
+    line(job?'目标方向':'备选院校','尚未添加');
+    line('比较项目',job?'岗位内容、薪资结构与工作地点':'导师匹配、资助与申请时间');
+    group(action('毕业去向对比 ↗','go','ca-under','choice'));
+  }else if(key==='travel'){
+    for(const t of tasks.filter(t=>t.id===5||/航班|旅行|飞往/.test(t.label)))line(compact(t.date)+'　'+t.time,t.label);
+    group(action('查看行程当天','select','ca-under',5));
+  }else if(key==='edit'){
+    text('把你想试的细节留下来。');
+    line('本期灵感示例','黑色皮革、弧形银饰、斜肩剪裁');
+    group(action('存一张图','add-image','ca-solid'),action('我的灵感 ↗','go','ca-under','style'));
+  }else{
+    const ideas={
+      health:['今天想怎么动？','去抱石','跳一支舞','散个步'],
+      weekend:['这周末，随心选一个。','约朋友抱石','去看展','一个人逛书店'],
+      people:['下次见面想做什么？','一起去试一家咖啡店','约朋友去跳舞'],
+      living:['想抽空整理什么？','清理重复照片','收拾书桌'],
+      growth:['最近哪次开始做事，比想象中容易？','我更容易开始的时候是']
+    };
+    const [prompt,...items]=ideas[key];text(prompt);
+    group(...items.map(s=>action(s,'prompt','ca-under',s)));
+  }
+}
+function status(){
+  const target=el('#ca-confirm');target.replaceChildren();target.hidden=!notice;
+  if(!notice)return;
+  target.append(piece('span','',notice));
+  if(destination)target.append(action('查看','review'));
+  if(undo)target.append(action('撤销','undo'));
+}
+function draw(){
+  const home=view==='home';
+  el('#ca-home').hidden=!home;el('#ca-inside').hidden=home||view==='index';el('#ca-catalog').hidden=view!=='index';
+  el('#ca-month-text').textContent=month(day).toUpperCase()+' '+day.slice(0,4);
+  el('.ca-index').setAttribute('aria-expanded',String(view==='index'));
+  box.replaceChildren();
+  if(home)renderHome();
+  else if(view==='index')renderIndex();
+  else{
+    const labels={add:'QUICK NOTE',move:'AGENDA',calendar:'2027',notes:'STUDY DESK'};
+    el('#ca-kicker').textContent=labels[view]||'CHI STUDIOS  /  2027';
+    el('[data-do="back"]').textContent=stack.length&&stack[stack.length-1]==='index'?'← INDEX':stack.length&&stack[stack.length-1]!=='home'?'← 返回':'← 日程';
+    if(view==='add')renderAdd();
+    else if(view==='calendar'||view==='move')renderDate(view==='move');
+    else if(view==='notes')renderNotes(lookup(reading));
+    else renderSection(view);
+  }
+  status();
+}
+function go(next,fromBack=false){
+  discardAdvice();
+  expandedAgenda=false;
+  if(view==='add')releaseDraft();
+  if(next==='home')stack=[];
+  else if(!fromBack&&next!==view)stack.push(view);
+  if(stack.length>18)stack.shift();
+
+  view=next;if(!undo)notice='';draw();
+}
+function back(){go(stack.pop()||'home',true)}
+function choose(id){
+  const t=lookup(id);if(!t)return;
+  day=t.date;focusId=t.id;go('home');
+}
+function report(message,where,reverse){
+  discardAdvice();
+  notice=message;destination=where;undo=reverse;stack=[];view='home';focusId=null;draw();
+}
+function addPhoto(){
+  const input=el('#ca-picture');if(input)input.click();
+}
+root.addEventListener('click',e=>{
+  if(!el('.ch-ask').contains(e.target))setIdeas(false);
+  const b=e.target.closest('button[data-do]');if(!b||!root.contains(b))return;
+  const key=b.dataset.do,val=b.dataset.value;
+  switch(key){
+    case 'index':if(view==='index')go('home');else{stack=[];view='home';releaseDraft();go('index')}break;
+    case 'home':focusId=null;go('home');break;
+    case 'calendar':if(view==='calendar')back();else go('calendar');break;
+    case 'desk':
+      if(view==='notes'){back();break}
+      reading=(ordered().find(t=>t.note&&t.date===day)||ordered().find(t=>t.note)||lookup(1)).id;
+      go('notes');break;
+    case 'open-note':reading=+val;go('notes');break;
+    case 'go':go(val);break;
+    case 'back':back();break;
+    case 'select':choose(val);break;
+    case 'example':day=exampleDay;focusId=null;go('home');break;
+    case 'day':day=val;focusId=null;go('home');break;
+    case 'add':if(view==='add')back();else go('add');break;
+    case 'add-image':go('add');addPhoto();break;
+    case 'photo':addPhoto();break;
+    case 'prompt':case 'sample':{
+      if(key==='prompt')go('add');
+      const field=el('#ca-input');field.value=val;syncDraft();field.focus({preventScroll:true});break;
+    }
+    case 'finish':{
+      const t=lookup(val);t.done=true;day=t.date;
+      report('已完成「'+t.label+'」','',()=>{t.done=false;focusId=t.id;day=t.date});break;
+    }
+    case 'move':advise('改期');break;
+    case 'more-days':expandedAgenda=!expandedAgenda;renderList(todayTask());break;
+    case 'starter':advise('怎么开始');break;
+    case 'suggest':setIdeas(ideas.hidden);break;
+    case 'idea':advise(b.textContent);break;
+    case 'accept':applyAdvice();break;
+    case 'alternative':alternative();break;
+    case 'dismiss':discardAdvice();showAdvice();break;
+    case 'try-next':{
+      const t=todayTask();if(t&&!t.fixed&&!t.deadline)propose(t,{from:1});break;
+    }
+    case 'manual':pickedSlot=plan&&plan.slot;go('move');break;
+    case 'confirm-date':{
+      const d=el('#ca-date');
+      if(!d.value||!d.validity.valid){el('#ca-conflict').textContent='请选择有效日期。';break}
+      if(view==='move')moveTo(d.value,el('#ca-time').value);
+      else{day=d.value;focusId=null;go('home')}
+      break;
+    }
+    case 'review':{
+      if(destination.startsWith('task:'))choose(destination.slice(5));
+      else if(destination)go(destination);break;
+    }
+    case 'undo':{
+      discardAdvice();if(undo)undo();undo=null;destination='';notice='已撤销';draw();break;
+    }
+  }
+});
+root.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return;
+  if(view==='home'&&(plan||!ideas.hidden)){
+    e.preventDefault();discardAdvice();showAdvice();
+  }else if(view!=='home'){e.preventDefault();back()}
+});
+draw();
+function drawHardware() {
+  const ctx=el('.ca-note .cs-wire').getContext('2d');
+  if(!ctx)return;
+  const points=[];
+  let x=242,y=228;
+  const curve=(x1,y1,x2,y2,x3,y3)=>{
+    const steps=Math.ceil(1.55*(Math.hypot(x1-x,y1-y)+Math.hypot(x2-x1,y2-y1)+Math.hypot(x3-x2,y3-y2)));
+    for(let i=0;i<steps;i++){
+      const f=i/steps,t=1-f,a=t*t*t,b=3*t*t*f,c=3*t*f*f,d=f*f*f;
+      points.push([a*x+b*x1+c*x2+d*x3,a*y+b*y1+c*y2+d*y3]);
+    }
+    x=x3;y=y3;
+  };
+  curve(203,175,204,141,241,75);
+  curve(260,36,272,5,302,10);
+  curve(339,16,343,47,322,96);
+  curve(304,139,278,188,251,233);
+  curve(207,306,146,381,75,410);
+  curve(15,434,-19,376,29,333);
+  const bridge=points.length;
+  curve(74,291,178,250,243,227);
+  curve(293,210,333,215,336,248);
+  curve(338,264,330,276,313,285);
+  ctx.scale(2,2);ctx.translate(14,12);
+  const trace=(start,end,radius,blur,dx,dy,opacity)=>{
+    ctx.save();
+    if(start>=bridge){
+      ctx.beginPath();ctx.rect(-14,-12,388,275);ctx.rect(322,262,52,208);ctx.clip();
+    }
+    ctx.beginPath();
+    for(let i=start;i<end;i++){
+      const [X,Y]=points[i];
+      if(i===start)ctx.moveTo(X,Y);else ctx.lineTo(X,Y);
+    }
+    ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=radius;
+    ctx.shadowColor='rgba(12,36,20,'+opacity+')';
+    ctx.shadowBlur=blur*2;ctx.shadowOffsetY=dy*2;ctx.shadowOffsetX=dx*2;
+    ctx.strokeStyle='#797e7e';ctx.stroke();ctx.restore();
+  };
+  const last=points.findIndex(([xx,yy],i)=>i>bridge && yy<290 && yy>260 && xx>320);
+  const end=last>0?last:points.length;
+  for(const params of [[12,12,-4,13,.34],[12,4,-2,5,.28],[12,1.8,-.6,1,.24]])trace(0,end,...params);
+  trace(end,points.length,12,2,1,2,.26);
+  const bright=(n,level)=>Math.min(255,Math.max(0,Math.round(n+level)));
+  const silver=(n,d)=>{
+    const c=bright(n,d);
+    return 'rgb('+Math.min(255,c+2)+','+c+','+Math.min(255,c+2)+')';
+  };
+  const render=(a,b)=>{
+    for(let i=a;i<b-1;i++){
+      const [ax,ay]=points[i],[bx,by]=points[i+1];
+      const dx=bx-ax,dy=by-ay,l=Math.hypot(dx,dy)||1;
+      const nx=-dy/l,ny=dx/l;
+      const R=6.55;
+      const light=.58*nx+.81*ny,k=0.5-0.18*light;
+      const h=Math.sin(.055*ax+.08*ay)*7+Math.cos(i*.035)*5;
+      const base=14*light+h;
+      const flare=95*Math.pow(Math.abs(Math.sin(4.13*Math.atan2(ny,nx)+.4)),28);
+      const g=ctx.createLinearGradient(ax-R*nx,ay-R*ny,ax+R*nx,ay+R*ny);
+      g.addColorStop(0,silver(58,base*.6));
+      g.addColorStop(.07,silver(167,base+flare));
+      g.addColorStop(.114,silver(238,base+flare*.5));
+      g.addColorStop(.17,silver(120,base+flare*.5));
+      g.addColorStop(k-.114,silver(118,base+flare));
+      g.addColorStop(k-.051,silver(244,base+flare*.8));
+      g.addColorStop(k+.032,silver(269,base));
+      g.addColorStop(k+.113,silver(193,base+flare));
+      g.addColorStop(.829,silver(143,-base+flare*.8));
+      g.addColorStop(.887,silver(251,-base+flare));
+      g.addColorStop(.957,silver(102,-base+flare*.55));
+      g.addColorStop(1,silver(51,-base));
+      ctx.beginPath();ctx.moveTo(ax-dx,ay-dy);ctx.lineTo(bx+dx,by+dy);
+      ctx.lineWidth=R*2;ctx.lineCap='butt';ctx.strokeStyle=g;ctx.stroke();
+    }
+  };
+  render(0,bridge+1);
+  trace(bridge+165,points.length-70,11,5,-2,6,.48);
+  render(bridge,end);
+  ctx.save();ctx.beginPath();ctx.rect(322,209,65,125);ctx.clip();
+  render(end-1,points.length);ctx.restore();
+}
+drawHardware();
+})();
+</script>
+</body>
+</html>
