@@ -7,10 +7,85 @@
 <style>
 :root{color-scheme:dark;--bg:#151a1d;--panel:#20272b;--ink:#ecede7;--muted:#a7b1b6;--accent:#b4cebf;--line:#394249}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 16px;border-radius:6px}button:hover,button.active{border-color:var(--accent);color:var(--accent)}button.primary{background:var(--accent);color:#17231e;border:0}button:disabled{opacity:.45;cursor:default}header{padding:22px 5%;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:24px Georgia,serif;letter-spacing:3px}.tag{font-size:12px;color:var(--accent)}nav{display:flex;gap:8px;overflow:auto;padding:18px 5%}main{max-width:1200px;padding:12px 5% 80px;margin:auto}h1{font:clamp(32px,5vw,52px)/1.2 Georgia,serif;margin:12px 0 20px}h2{font:25px Georgia,serif}h3{margin:8px 0}p{margin:10px 0}.muted,small{color:var(--muted)}.eyebrow{letter-spacing:2px;font-size:12px;color:var(--accent)}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}.card{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:16px 0}.hero{border-top:3px solid var(--accent)}.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.task{padding:18px 0;border-bottom:1px solid var(--line)}.status{font-size:12px;color:var(--accent)}textarea,input,select{width:100%;padding:12px;background:#151c20;color:var(--ink);border:1px solid #66747c;border-radius:6px}textarea{min-height:160px;resize:vertical}label{display:block;margin:16px 0 6px}.tabs{display:flex;gap:8px;flex-wrap:wrap}.feedback{padding:16px;background:#182b25;border-left:3px solid var(--accent);margin-top:16px;white-space:pre-line}.note{white-space:pre-wrap}.chip{display:inline-block;padding:4px 10px;background:#303c40;border-radius:20px;font-size:12px;margin-right:6px}dialog{width:min(540px,94vw);max-height:90vh;overflow:auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:26px}dialog::backdrop{background:#000a}svg{max-width:100%;height:auto;background:#e8eee7;border-radius:6px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--accent);color:#17231e;padding:12px 20px;border-radius:8px;z-index:10;max-width:90vw}.progress{height:5px;background:#3a454a;margin:16px 0}.progress span{display:block;height:100%;background:var(--accent)}a{color:var(--accent)}@media(max-width:720px){.grid{grid-template-columns:1fr}.card{padding:18px}header{padding:18px 5%}.brand{font-size:20px}nav button{white-space:nowrap}main{padding-top:0}h1{margin-bottom:12px}}
+
+/* Study edition: editorial structure with a quieter reading surface. */
+:root{
+  --bg:#202825;--panel:#29332e;--ink:#e3e8df;--muted:#b4c0b6;
+  --accent:#bdd1bb;--line:#4b5b50;--field:#222c26;--feedback:#303f34;
+  --serif:'Bodoni 72','Bodoni MT',Didot,'Times New Roman','Songti SC',serif;
+  color-scheme:dark;
+}
+:root[data-theme="paper"]{
+  --bg:#cbd5c8;--panel:#e3e9dc;--ink:#27372d;--muted:#4d6053;
+  --accent:#355b42;--line:#8e9f8c;--field:#edf0e6;--feedback:#d4dfce;
+  color-scheme:light;
+}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{font-family:'PingFang SC','Noto Sans CJK SC',system-ui,sans-serif;
+  font-size:16px;line-height:1.8;background:var(--bg);color:var(--ink)}
+header{max-width:1320px;margin:auto;padding:25px 5% 18px;border-color:var(--line);align-items:center}
+.brand{font-family:var(--serif);font-size:30px;font-weight:700;letter-spacing:-.7px;white-space:nowrap}
+.header-tools{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.header-tools a{font:16px var(--serif);text-decoration:none;color:var(--muted)}
+.tag{font-size:11px;letter-spacing:.1em;color:var(--muted)}
+nav{max-width:1200px;margin:auto;padding:12px 5% 26px;border-bottom:1px solid var(--line)}
+nav button{border:0;border-radius:0;font:18px var(--serif);color:var(--muted);padding:10px 14px}
+nav button.active{color:var(--ink);text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:1px}
+button{min-height:44px;border-radius:2px;border-color:var(--line);transition:background .15s}
+button:hover{background:var(--feedback);color:var(--ink);border-color:var(--accent)}
+button.primary{background:var(--accent);color:#202e23;font-weight:600}
+:root[data-theme="paper"] button.primary{color:#f0f3eb}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+main{padding-top:30px;max-width:1200px}
+h1{font-family:var(--serif);font-size:clamp(30px,4.5vw,48px);letter-spacing:-.035em;font-weight:500;line-height:1.15}
+h2{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.35}
+h3{font-size:18px;line-height:1.6;font-weight:550}
+.eyebrow{font:12px/1.6 var(--serif);letter-spacing:.13em;color:var(--muted)}
+.grid{grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr);gap:42px}
+.card{border-radius:0;border:0;background:var(--panel);padding:28px 30px;margin:22px 0;
+  box-shadow:0 2px 0 #00000005,0 10px 22px -17px #0009}
+.hero{border:0;border-top:1px solid var(--accent);padding-block:32px}
+.task{padding:22px 0;border-color:var(--line)}
+.status{color:var(--accent);font-size:11px;letter-spacing:.09em}
+.muted,small{color:var(--muted)}small{font-size:14px;line-height:1.7}
+.chip{border:1px solid var(--line);border-radius:0;background:transparent;color:var(--muted);font-size:12px;padding:2px 8px}
+.progress{height:3px;background:var(--line)}
+textarea,input,select{border-color:var(--line);background:var(--field);color:var(--ink);
+  border-radius:2px;font-size:17px;line-height:1.85;padding:14px 16px}
+textarea{min-height:260px}
+textarea::placeholder,input::placeholder{color:var(--muted);opacity:1}
+#workspace{max-width:850px;padding:32px 40px}
+#workspace p{max-width:65ch;margin-block:18px;line-height:1.95}
+#workspace svg{display:block;max-width:600px;margin:22px 0;background:#dce4d7;border-radius:0}
+.feedback{background:var(--feedback);border-left:2px solid var(--accent);padding:20px;line-height:1.9}
+.tabs{border-bottom:1px solid var(--line);gap:10px;padding-bottom:12px}
+.tabs button.active{background:var(--feedback);color:var(--ink)}
+dialog{border-radius:2px;background:var(--panel);color:var(--ink);padding:30px}
+.note{max-width:65ch;line-height:1.95}
+#theme-toggle{font-size:13px;padding:6px 12px}
+.toast{background:var(--accent);color:#202e23;border-radius:2px}
+:root[data-theme="paper"] .toast{background:#355b42;color:#f0f3eb}
+@media(max-width:720px){
+  header{flex-wrap:wrap;gap:10px;padding-top:18px}
+  .brand{font-size:26px}
+  .header-tools{gap:12px}.header-tools .tag{display:none}
+  nav{gap:0;padding-top:8px;padding-bottom:16px}
+  nav button{font-size:16px;padding:10px 12px}
+  main{padding-top:24px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .card,#workspace{padding:24px 20px}
+  h1{font-size:34px}
+  #workspace p{line-height:1.95}
+  .row{align-items:flex-start}
+  .task .row>div{min-width:0;flex:1 1 180px}
+  textarea{min-height:240px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+
 </style>
 </head>
 <body>
-<header><div class="brand">CHI <span class="muted">/</span> STUDY</div><span class="tag">FUNCTIONAL PROTOTYPE · 模拟课程</span></header>
+<header><div class="brand">CHI <span class="muted">/</span> STUDY</div><div class="header-tools"><a href="./studios/">Studios ↗</a><button id="theme-toggle" aria-label="切换浅纸色或暮色阅读主题"></button><span class="tag">FUNCTIONAL PROTOTYPE · 模拟课程</span></div></header>
 <nav aria-label="主导航" id="nav"></nav>
 <main id="app"></main>
 <dialog id="reschedule"><h2>Adjust your plan</h2><p>先说明变化，再确认建议。未确认前不改变任务。</p><label for="reason">原因</label><select id="reason"><option>临时出门</option><option>精力不足</option><option>题目卡住</option><option>时间不够</option></select><label for="minutes">今天剩余可学习时间（分钟）</label><input id="minutes" type="number" min="0" max="480" value="20"><div class="actions"><button id="suggest">生成改期建议</button></div><div id="proposal"></div><div class="actions"><button id="cancel">取消</button><button class="primary" id="confirm" disabled>确认更新</button></div></dialog>
@@ -18,6 +93,19 @@
 <script>
 'use strict';
 const KEY = 'chi-study-prototype-v1';
+let readingTheme = 'dusk';
+try { readingTheme = localStorage.getItem('chi-study-theme') === 'paper' ? 'paper' : 'dusk'; } catch {}
+function applyTheme() {
+  document.documentElement.dataset.theme = readingTheme;
+  document.querySelector('#theme-toggle').textContent = readingTheme === 'paper' ? '暮色 / Dark' : '纸色 / Light';
+  document.querySelector('#theme-toggle').setAttribute('aria-pressed', String(readingTheme === 'paper'));
+}
+document.querySelector('#theme-toggle').onclick = () => {
+  readingTheme = readingTheme === 'paper' ? 'dusk' : 'paper';
+  applyTheme();
+  try { localStorage.setItem('chi-study-theme', readingTheme); } catch {}
+};
+applyTheme();
 const initial = { done: [], drafts: {}, notes: [], moves: {}, checks: {} };
 let state;
 try { state = { ...initial, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { state = { ...initial }; }
@@ -44,18 +132,18 @@ function render() {
   const app = $('#app');
   if (page === 'today') {
     const next = tasks.findIndex((_,i) => !state.done.includes(i) && !state.moves[i]);
-    app.innerHTML = '<div class="eyebrow">YOUR STUDY DESK · 演示日程</div><h1>A clear place to begin.</h1><p class="muted">今天的重点、接下来的一步，以及需要帮助的地方。</p><div class="grid"><section><div class="card hero"><span class="eyebrow">UP NEXT</span><h2>' + (next < 0 ? '今日任务已处理' : tasks[next].title) + '</h2><p>' + (next < 0 ? '可以回顾记录，或自由浏览课程资料。' : tasks[next].standard) + '</p><div class="actions">' + (next < 0 ? '' : '<button class="primary" data-task="' + next + '">开始学习 →</button>') + '<button id="adjust">调整今天安排</button></div></div><h2>Your plan</h2>' + taskList() + '</section><aside><div class="card"><span class="eyebrow">COURSE SNAPSHOT</span><h2>Circuit Analysis</h2><span class="chip">示例课程</span><p>Week 02 · 节点分析与一阶电路</p><div class="progress"><span style="width:' + state.done.length / tasks.length * 100 + '%"></span></div><p>' + state.done.length + ' / 3 项任务完成</p><small>演示截止：周五 Tutorial 2</small></div><div class="card"><h3>Need a hand?</h3><p class="muted">进入任务后选择提示、逐步拆解或完整讲解。</p><small>本版为固定教学示例，不具备真实 AI 判断能力。</small></div></aside></div>';
+    app.innerHTML = '<div class="eyebrow">YOUR STUDY DESK · 演示日程</div><h1>Your study desk.</h1><p class="muted">今天的重点、接下来的一步，以及需要帮助的地方。</p><div class="grid"><section><div class="card hero"><span class="eyebrow">UP NEXT</span><h2>' + (next < 0 ? '今日任务已处理' : tasks[next].title) + '</h2><p>' + (next < 0 ? '可以回顾记录，或自由浏览课程资料。' : tasks[next].standard) + '</p><div class="actions">' + (next < 0 ? '' : '<button class="primary" data-task="' + next + '">开始学习 →</button>') + '<button id="adjust">调整今天安排</button></div></div><h2>Your plan</h2>' + taskList() + '</section><aside><div class="card"><span class="eyebrow">COURSE SNAPSHOT</span><h2>Circuit Analysis</h2><span class="chip">示例课程</span><p>Week 02 · 节点分析与一阶电路</p><div class="progress"><span style="width:' + state.done.length / tasks.length * 100 + '%"></span></div><p>' + state.done.length + ' / 3 项任务完成</p><small>演示截止：周五 Tutorial 2</small></div><div class="card"><h3>Need a hand?</h3><p class="muted">进入任务后选择提示、逐步拆解或完整讲解。</p><small>本版为固定教学示例，不具备真实 AI 判断能力。</small></div></aside></div>';
     $('#adjust').onclick = showReschedule;
   } else if (page === 'courses') {
-    app.innerHTML = '<div class="eyebrow">COURSE LIBRARY</div><h1>Everything in context.</h1><div class="card"><span class="chip">DEMO · 非学校实际课程</span><h2>Circuit Analysis</h2><p>保留资料 → 任务 → 作答 → 笔记之间的关联。</p><h3>Week 02 / Node voltage & RC circuits</h3><p class="muted">Lecture excerpt · Tutorial · Recall practice</p>' + taskList() + '</div>';
+    app.innerHTML = '<div class="eyebrow">COURSE LIBRARY</div><h1>Course library.</h1><div class="card"><span class="chip">DEMO · 非学校实际课程</span><h2>Circuit Analysis</h2><p>保留资料 → 任务 → 作答 → 笔记之间的关联。</p><h3>Week 02 / Node voltage & RC circuits</h3><p class="muted">Lecture excerpt · Tutorial · Recall practice</p>' + taskList() + '</div>';
   } else if (page === 'learn') {
     renderWorkspace();
   } else if (page === 'notes') {
-    app.innerHTML = '<div class="eyebrow">YOUR NOTEBOOK</div><h1>Keep what matters.</h1><p class="muted">从任务保存的记录留在当前浏览器，不会跨设备同步。</p>' + (state.notes.length ? state.notes.map((n,i) => '<article class="card"><small>' + escapeHtml(n.source) + ' · 待核实草稿</small><p class="note">' + escapeHtml(n.text) + '</p><div class="actions"><button data-note-task="' + n.task + '">回到原题</button><button data-delete="' + i + '">删除</button></div></article>').join('') : '<div class="card">还没有笔记。在任务的作答区保存第一条记录。</div>');
+    app.innerHTML = '<div class="eyebrow">YOUR NOTEBOOK</div><h1>Study notes.</h1><p class="muted">从任务保存的记录留在当前浏览器，不会跨设备同步。</p>' + (state.notes.length ? state.notes.map((n,i) => '<article class="card"><small>' + escapeHtml(n.source) + ' · 待核实草稿</small><p class="note">' + escapeHtml(n.text) + '</p><div class="actions"><button data-note-task="' + n.task + '">回到原题</button><button data-delete="' + i + '">删除</button></div></article>').join('') : '<div class="card">还没有笔记。在任务的作答区保存第一条记录。</div>');
     document.querySelectorAll('[data-delete]').forEach(b => b.onclick = () => { if (confirm('删除这条学习记录？')) { state.notes.splice(Number(b.dataset.delete),1); save(); render(); } });
     document.querySelectorAll('[data-note-task]').forEach(b => b.onclick = () => openTask(Number(b.dataset.noteTask)));
   } else {
-    app.innerHTML = '<div class="eyebrow">CONNECTIONS</div><h1>Know what is connected.</h1><div class="card"><h3>当前可用</h3><p>模拟课程、任务切换、草稿保存、自测、笔记、改期确认。</p><h3>尚未连接</h3><p>Canvas · Apple Calendar · AI 辅导 / OCR · 手机推送 · 账号及跨设备同步。</p><p class="muted">本页为公开原型。不要输入账户密码、密钥或敏感个人资料。学习记录仅在本机浏览器保存，清理浏览器数据会删除记录。</p></div>';
+    app.innerHTML = '<div class="eyebrow">CONNECTIONS</div><h1>Connections.</h1><div class="card"><h3>当前可用</h3><p>模拟课程、任务切换、草稿保存、自测、笔记、改期确认。</p><h3>尚未连接</h3><p>Canvas · Apple Calendar · AI 辅导 / OCR · 手机推送 · 账号及跨设备同步。</p><p class="muted">本页为公开原型。不要输入账户密码、密钥或敏感个人资料。学习记录仅在本机浏览器保存，清理浏览器数据会删除记录。</p></div>';
   }
   document.querySelectorAll('[data-page]').forEach(b => b.onclick = () => go(b.dataset.page));
   document.querySelectorAll('[data-task]').forEach(b => b.onclick = () => openTask(Number(b.dataset.task)));
