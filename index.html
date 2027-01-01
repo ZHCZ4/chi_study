@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHI / Study</title>
+<style>
+:root{color-scheme:dark;--bg:#151a1d;--panel:#20272b;--ink:#ecede7;--muted:#a7b1b6;--accent:#b4cebf;--line:#394249}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 16px;border-radius:6px}button:hover,button.active{border-color:var(--accent);color:var(--accent)}button.primary{background:var(--accent);color:#17231e;border:0}button:disabled{opacity:.45;cursor:default}header{padding:22px 5%;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:24px Georgia,serif;letter-spacing:3px}.tag{font-size:12px;color:var(--accent)}nav{display:flex;gap:8px;overflow:auto;padding:18px 5%}main{max-width:1200px;padding:12px 5% 80px;margin:auto}h1{font:clamp(32px,5vw,52px)/1.2 Georgia,serif;margin:12px 0 20px}h2{font:25px Georgia,serif}h3{margin:8px 0}p{margin:10px 0}.muted,small{color:var(--muted)}.eyebrow{letter-spacing:2px;font-size:12px;color:var(--accent)}.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}.card{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:16px 0}.hero{border-top:3px solid var(--accent)}.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.task{padding:18px 0;border-bottom:1px solid var(--line)}.status{font-size:12px;color:var(--accent)}textarea,input,select{width:100%;padding:12px;background:#151c20;color:var(--ink);border:1px solid #66747c;border-radius:6px}textarea{min-height:160px;resize:vertical}label{display:block;margin:16px 0 6px}.tabs{display:flex;gap:8px;flex-wrap:wrap}.feedback{padding:16px;background:#182b25;border-left:3px solid var(--accent);margin-top:16px;white-space:pre-line}.note{white-space:pre-wrap}.chip{display:inline-block;padding:4px 10px;background:#303c40;border-radius:20px;font-size:12px;margin-right:6px}dialog{width:min(540px,94vw);max-height:90vh;overflow:auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:26px}dialog::backdrop{background:#000a}svg{max-width:100%;height:auto;background:#e8eee7;border-radius:6px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--accent);color:#17231e;padding:12px 20px;border-radius:8px;z-index:10;max-width:90vw}.progress{height:5px;background:#3a454a;margin:16px 0}.progress span{display:block;height:100%;background:var(--accent)}a{color:var(--accent)}@media(max-width:720px){.grid{grid-template-columns:1fr}.card{padding:18px}header{padding:18px 5%}.brand{font-size:20px}nav button{white-space:nowrap}main{padding-top:0}h1{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header><div class="brand">CHI <span class="muted">/</span> STUDY</div><span class="tag">FUNCTIONAL PROTOTYPE · 模拟课程</span></header>
+<nav aria-label="主导航" id="nav"></nav>
+<main id="app"></main>
+<dialog id="reschedule"><h2>Adjust your plan</h2><p>先说明变化，再确认建议。未确认前不改变任务。</p><label for="reason">原因</label><select id="reason"><option>临时出门</option><option>精力不足</option><option>题目卡住</option><option>时间不够</option></select><label for="minutes">今天剩余可学习时间（分钟）</label><input id="minutes" type="number" min="0" max="480" value="20"><div class="actions"><button id="suggest">生成改期建议</button></div><div id="proposal"></div><div class="actions"><button id="cancel">取消</button><button class="primary" id="confirm" disabled>确认更新</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
+const KEY = 'chi-study-prototype-v1';
+const initial = { done: [], drafts: {}, notes: [], moves: {}, checks: {} };
+let state;
+try { state = { ...initial, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { state = { ...initial }; }
+let page = 'today', tab = 'material', selected = 0, pending = null;
+const tasks = [
+  { title: 'Node voltage / 节点电压法', kind: 'Practice', duration: 40, time: '14:00–14:40', standard: '列出节点方程并求电压，再独立完成一个自测。' },
+  { title: 'RC circuits / 一阶电路', kind: 'Preview', duration: 30, time: '14:50–15:20', standard: '阅读示例资料，用自己的话解释时间常数，或记录一个具体问题。' },
+  { title: 'Recall / 薄弱点回顾', kind: 'Review', duration: 15, time: '15:30–15:45', standard: '写出节点电流方程并说明符号依据。' }
+];
+const $ = (s) => document.querySelector(s);
+const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); }
+  catch { toast('浏览器存储不可用，当前进度可能无法保留。'); }
+}
+function toast(message) { $('#toast').textContent = message; $('#toast').hidden = false; setTimeout(() => $('#toast').hidden = true, 3500); }
+function go(next) { page = next; render(); window.scrollTo(0,0); }
+function openTask(i) { selected = i; tab = 'material'; go('learn'); }
+function taskList() {
+  return tasks.map((t,i) => '<div class="task"><div class="row"><div><span class="status">' + (state.done.includes(i) ? '✓ COMPLETED' : state.moves[i] ? 'RESCHEDULED' : t.kind.toUpperCase()) + '</span><h3>' + t.title + '</h3><small>' + escapeHtml(state.moves[i] || t.time + ' · ' + t.duration + ' min') + '</small></div><button data-task="' + i + '">' + (state.done.includes(i) ? '回看' : '进入任务 →') + '</button></div></div>').join('');
+}
+function render() {
+  $('#nav').innerHTML = [['today','Today'],['courses','Courses'],['learn','Workspace'],['notes','Notebook'],['connections','Connections']].map(([key,label]) => '<button data-page="' + key + '" class="' + (page === key ? 'active' : '') + '">' + label + '</button>').join('');
+  const app = $('#app');
+  if (page === 'today') {
+    const next = tasks.findIndex((_,i) => !state.done.includes(i) && !state.moves[i]);
+    app.innerHTML = '<div class="eyebrow">YOUR STUDY DESK · 演示日程</div><h1>A clear place to begin.</h1><p class="muted">今天的重点、接下来的一步，以及需要帮助的地方。</p><div class="grid"><section><div class="card hero"><span class="eyebrow">UP NEXT</span><h2>' + (next < 0 ? '今日任务已处理' : tasks[next].title) + '</h2><p>' + (next < 0 ? '可以回顾记录，或自由浏览课程资料。' : tasks[next].standard) + '</p><div class="actions">' + (next < 0 ? '' : '<button class="primary" data-task="' + next + '">开始学习 →</button>') + '<button id="adjust">调整今天安排</button></div></div><h2>Your plan</h2>' + taskList() + '</section><aside><div class="card"><span class="eyebrow">COURSE SNAPSHOT</span><h2>Circuit Analysis</h2><span class="chip">示例课程</span><p>Week 02 · 节点分析与一阶电路</p><div class="progress"><span style="width:' + state.done.length / tasks.length * 100 + '%"></span></div><p>' + state.done.length + ' / 3 项任务完成</p><small>演示截止：周五 Tutorial 2</small></div><div class="card"><h3>Need a hand?</h3><p class="muted">进入任务后选择提示、逐步拆解或完整讲解。</p><small>本版为固定教学示例，不具备真实 AI 判断能力。</small></div></aside></div>';
+    $('#adjust').onclick = showReschedule;
+  } else if (page === 'courses') {
+    app.innerHTML = '<div class="eyebrow">COURSE LIBRARY</div><h1>Everything in context.</h1><div class="card"><span class="chip">DEMO · 非学校实际课程</span><h2>Circuit Analysis</h2><p>保留资料 → 任务 → 作答 → 笔记之间的关联。</p><h3>Week 02 / Node voltage & RC circuits</h3><p class="muted">Lecture excerpt · Tutorial · Recall practice</p>' + taskList() + '</div>';
+  } else if (page === 'learn') {
+    renderWorkspace();
+  } else if (page === 'notes') {
+    app.innerHTML = '<div class="eyebrow">YOUR NOTEBOOK</div><h1>Keep what matters.</h1><p class="muted">从任务保存的记录留在当前浏览器，不会跨设备同步。</p>' + (state.notes.length ? state.notes.map((n,i) => '<article class="card"><small>' + escapeHtml(n.source) + ' · 待核实草稿</small><p class="note">' + escapeHtml(n.text) + '</p><div class="actions"><button data-note-task="' + n.task + '">回到原题</button><button data-delete="' + i + '">删除</button></div></article>').join('') : '<div class="card">还没有笔记。在任务的作答区保存第一条记录。</div>');
+    document.querySelectorAll('[data-delete]').forEach(b => b.onclick = () => { if (confirm('删除这条学习记录？')) { state.notes.splice(Number(b.dataset.delete),1); save(); render(); } });
+    document.querySelectorAll('[data-note-task]').forEach(b => b.onclick = () => openTask(Number(b.dataset.noteTask)));
+  } else {
+    app.innerHTML = '<div class="eyebrow">CONNECTIONS</div><h1>Know what is connected.</h1><div class="card"><h3>当前可用</h3><p>模拟课程、任务切换、草稿保存、自测、笔记、改期确认。</p><h3>尚未连接</h3><p>Canvas · Apple Calendar · AI 辅导 / OCR · 手机推送 · 账号及跨设备同步。</p><p class="muted">本页为公开原型。不要输入账户密码、密钥或敏感个人资料。学习记录仅在本机浏览器保存，清理浏览器数据会删除记录。</p></div>';
+  }
+  document.querySelectorAll('[data-page]').forEach(b => b.onclick = () => go(b.dataset.page));
+  document.querySelectorAll('[data-task]').forEach(b => b.onclick = () => openTask(Number(b.dataset.task)));
+}
+function renderWorkspace() {
+  const t = tasks[selected];
+  $('#app').innerHTML = '<div class="eyebrow">CIRCUIT ANALYSIS / WEEK 02 / DEMO</div><h1>' + t.title + '</h1><p class="muted">完成标准：' + t.standard + '</p><div class="tabs">' + [['material','资料 / Read'],['answer','作答 / Work'],['help','辅导 / Help']].map(([key,label]) => '<button data-tab="' + key + '" class="' + (key === tab ? 'active' : '') + '">' + label + '</button>').join('') + '</div><section class="card" id="workspace"></section>';
+  const box = $('#workspace');
+  if (tab === 'material') {
+    box.innerHTML = selected === 1 ? '<span class="eyebrow">LECTURE EXCERPT · 原创示例 P.2</span><h2>Time constant</h2><p>RC 电路的时间常数 τ = RC。电容充电一个时间常数后，电压达到最终变化量的约 63.2%。</p><p>若 R = 2 kΩ、C = 10 μF，则 τ = 20 ms。</p><p>思考：电阻变大时，充电速度如何变化？</p><button class="primary" id="start-answer">开始作答</button>' : '<span class="eyebrow">TUTORIAL · 原创示例 P.1</span><h2>Find the node voltage V.</h2><svg viewBox="0 0 520 220" role="img" aria-label="节点 V 通过2千欧电阻连接10伏节点，通过3千欧电阻接地"><g stroke="#253f36" fill="none" stroke-width="3"><path d="M65 95H120l10 -12 15 24 15 -24 15 24 15 -24 15 24 10 -12H275"/><path d="M275 95H320l10 -12 15 24 15 -24 15 24 15 -24 15 24 10 -12H465V180H65"/><circle cx="275" cy="95" r="5" fill="#253f36"/><path d="M275 95V45"/></g><g fill="#253f36" font-size="19" font-family="system-ui"><text x="28" y="65">10 V</text><text x="140" y="55">2 kΩ</text><text x="345" y="55">3 kΩ</text><text x="265" y="32">V</text><text x="225" y="208">Ground / 0 V</text></g></svg><p>节点 V 无额外电流源。列出 KCL 方程，并求 V。</p><p class="muted">参考：流出节点的电流可写作 (V − V邻点) / R，所有支路电流的代数和为零。</p><button class="primary" id="start-answer">开始作答</button>';
+    $('#start-answer').onclick = () => { tab = 'answer'; render(); };
+  } else if (tab === 'answer') {
+    box.innerHTML = '<label for="draft">你的过程 / 草稿（自动保存）</label><textarea id="draft" placeholder="写下已知条件、列式、计算过程，或目前的具体问题…">' + escapeHtml(state.drafts[selected] || '') + '</textarea><p><small>原型支持文字和公式文本；照片检查与代码执行尚未接入。</small></p><div class="actions"><button id="note">保存为学习记录</button><button id="check">独立自测</button></div><div id="check-area"></div><div class="actions"><button class="primary" id="finish">' + (state.done.includes(selected) ? '已完成 ✓' : '按标准完成任务') + '</button></div><div id="result" role="status"></div>';
+    $('#draft').oninput = e => { state.drafts[selected] = e.target.value; save(); };
+    $('#note').onclick = () => {
+      const text = (state.drafts[selected] || '').trim();
+      if (!text) return toast('先写下你的过程或问题。');
+      state.notes.push({ source: 'Demo / Week 02 / ' + t.title, task: selected, text }); save(); toast('已保存为待核实的学习记录。');
+    };
+    $('#check').onclick = () => {
+      $('#check-area').innerHTML = '<div class="feedback">独立自测：若 10 V 通过 1 kΩ 电阻连接节点，再通过 1 kΩ 接地，节点电压是多少？<label for="quiz">电压（V）</label><input id="quiz" type="number" step="any"><button id="submit-quiz">检查自测</button><p id="quiz-result"></p></div>';
+      $('#submit-quiz').onclick = () => {
+        const value = $('#quiz').value.trim();
+        const ok = value !== '' && Math.abs(Number(value) - 5) < 0.01;
+        state.checks[selected] = ok; save();
+        $('#quiz-result').textContent = ok ? '正确：相同电阻各分得 5 V。已记录此次自测。' : '再检查：(V − 10)/1000 + V/1000 = 0。可回到辅导区拆解。';
+      };
+    };
+    $('#finish').onclick = () => {
+      if (!(state.drafts[selected] || '').trim()) return toast('请先留下作答或具体问题。');
+      if (selected !== 1 && !state.checks[selected]) return toast('这项任务需要先通过独立自测。');
+      if (!state.done.includes(selected)) state.done.push(selected);
+      save(); render(); toast('任务已完成，首页进度已更新。');
+    };
+  } else {
+    box.innerHTML = '<span class="chip">固定示例 · 非真实 AI</span><h2>Where are you stuck?</h2><p>这些按钮展示不同辅导深度。不会识别或批改你输入的任意答案。</p><div class="actions"><button data-help="hint">给一点提示</button><button data-help="steps">一起拆解</button><button data-help="full">完整讲解</button></div><div id="help-result" role="status"></div>';
+    const texts = selected === 1 ? {
+      hint: '从 τ = RC 开始，把 kΩ 换算成 Ω，μF 换算成 F。',
+      steps: '① 2 kΩ = 2000 Ω。② 10 μF = 0.00001 F。③ 将两者相乘。你能算出秒数并换成毫秒吗？',
+      full: 'τ = 2000 × 0.00001 = 0.02 s = 20 ms。R 变大，时间常数变大，充电更慢。'
+    } : {
+      hint: '先只看节点 V：它连接几条支路？每条支路另一端的电压是多少？',
+      steps: '① 取流出 V 为正。② 左支路为 (V − 10)/2000。③ 右支路为 V/3000。④ 两者之和为零。先尝试消去分母。',
+      full: '(V − 10)/2000 + V/3000 = 0。两边乘以 6000：3(V − 10) + 2V = 0，所以 5V = 30，V = 6 V。左支路实际流入 2 mA，右支路流出 2 mA，满足 KCL。'
+    };
+    document.querySelectorAll('[data-help]').forEach(b => b.onclick = () => { $('#help-result').className = 'feedback'; $('#help-result').textContent = texts[b.dataset.help]; });
+  }
+  document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { tab = b.dataset.tab; render(); });
+}
+function showReschedule() {
+  pending = null;
+  $('#proposal').textContent = '';
+  $('#confirm').disabled = true;
+  $('#reschedule').showModal();
+}
+$('#suggest').onclick = () => {
+  const value = $('#minutes').value;
+  const minutes = Number(value);
+  if (!value.trim() || !Number.isFinite(minutes) || minutes < 0 || minutes > 480) return toast('请输入 0–480 分钟。');
+  const remaining = tasks.map((t,i) => ({...t,i})).filter(t => !state.done.includes(t.i) && !state.moves[t.i]);
+  pending = {};
+  let available = minutes;
+  const lines = remaining.map(t => {
+    if (t.duration <= available) { available -= t.duration; return '保留今天：' + t.title; }
+    pending[t.i] = '明天固定学习时段 · 待实际日历接入';
+    return '建议移至明天：' + t.title + '（' + t.duration + ' 分钟）';
+  });
+  $('#proposal').className = 'feedback';
+  $('#proposal').textContent = '原因：' + $('#reason').value + '\n' + (lines.join('\n') || '没有需要改期的任务。') + '\n本次仅按演示任务时长重排，不读取真实空档；未新增学习时间。';
+  $('#confirm').disabled = !remaining.length;
+};
+['reason','minutes'].forEach(id => $('#' + id).oninput = () => { pending = null; $('#confirm').disabled = true; $('#proposal').textContent = '条件已变化，请重新生成建议。'; });
+$('#cancel').onclick = () => $('#reschedule').close();
+$('#confirm').onclick = () => { if (!pending) return; state.moves = {...state.moves,...pending}; save(); $('#reschedule').close(); render(); toast('已按确认方案更新演示计划，未写入 Apple 日历。'); };
+render();
+</script>
+</body>
+</html>
